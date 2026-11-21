@@ -32,7 +32,12 @@ const siteIdentitySchema = {
       priceRange: "$$$",
       paymentAccepted: "Cash, Credit Card, HSA, FSA, Insurance",
       hasMap: GOOGLE_BUSINESS_URL,
-      sameAs: [GOOGLE_BUSINESS_URL],
+      sameAs: [
+        GOOGLE_BUSINESS_URL,
+        "https://www.instagram.com/ywphysicaltherapy",
+        "https://www.facebook.com/profile.php?id=61557323549208",
+        "https://www.zocdoc.com/practice/yw-physical-therapy-124032",
+      ],
       address: {
         "@type": "PostalAddress",
         streetAddress: "224 W 35th St #301-5",
@@ -73,6 +78,14 @@ const siteIdentitySchema = {
       worksFor: { "@id": `${SITE_URL}/#clinic` },
       url: `${SITE_URL}/about-dr-eric-wu/`,
       image: `${SITE_URL}/assets/me.jpg`,
+      sameAs: [
+        GOOGLE_BUSINESS_URL,
+        "https://www.instagram.com/ywphysicaltherapy",
+        "https://www.facebook.com/profile.php?id=61557323549208",
+        "https://www.zocdoc.com/practice/yw-physical-therapy-124032",
+        "https://www.researchgate.net/profile/Yu-Kuang-Wu",
+        "https://orcid.org/0000-0002-6145-5696",
+      ],
       knowsLanguage: ["en", "zh", "yue"],
       knowsAbout: [
         "Movement analysis",

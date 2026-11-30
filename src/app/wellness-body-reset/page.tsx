@@ -661,7 +661,7 @@ export default function WellnessBodyResetPage() {
           </div>
           <div>
             <p className="type-label text-brand-muted/60 mb-1">Hours</p>
-            <p className="font-body text-brand-muted text-sm">Mon · Wed 10am–4pm · Thu 10am–7pm</p>
+            <p className="font-body text-brand-muted text-sm">Mon / Wed / Fri 10am–4pm · Thu 10am–7pm</p>
           </div>
           <div>
             <p className="type-label text-brand-muted/60 mb-1">Contact</p>

@@ -11,7 +11,7 @@ const steps = [
   {
     num: "01",
     title: "Choose a Time",
-    desc: "Select an available slot from the booking calendar. Sessions are Monday and Wednesday 10am–4pm, and Thursday 10am–7pm.",
+    desc: "Select an available slot from the booking calendar. Sessions are Monday, Wednesday, and Friday 10am–4pm, and Thursday 10am–7pm.",
   },
   {
     num: "02",
@@ -59,7 +59,7 @@ export default function BookPage() {
             className="type-body-l text-brand-muted max-w-2xl mx-auto mb-10"
           >
             One-on-one physical therapy in Midtown Manhattan, two blocks from Penn Station.
-            By appointment only — Mon / Wed 10am–4pm, Thu 10am–7pm.
+            By appointment only — Mon / Wed / Fri 10am–4pm, Thu 10am–7pm.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -191,6 +191,7 @@ export default function BookPage() {
                     <p>Monday · 10am – 4pm</p>
                     <p>Wednesday · 10am – 4pm</p>
                     <p>Thursday · 10am – 7pm</p>
+                    <p>Friday · 10am – 4pm</p>
                     <p className="text-xs text-brand-muted/50 mt-2">By appointment only</p>
                   </div>
                 </div>

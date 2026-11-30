@@ -55,7 +55,7 @@ const siteIdentitySchema = {
       openingHoursSpecification: [
         {
           "@type": "OpeningHoursSpecification",
-          dayOfWeek: ["Monday", "Wednesday"],
+          dayOfWeek: ["Monday", "Wednesday", "Friday"],
           opens: "10:00",
           closes: "16:00",
         },

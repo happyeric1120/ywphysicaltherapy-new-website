@@ -44,6 +44,12 @@ const recoveryWellnessPricing = [
     tag: "Self-pay only",
     desc: "HRV-based Human System Profile™, guided recovery-focused support session, and post-session reassessment. Wellness-focused and self-pay.",
   },
+  {
+    service: "Recovery Reset Session (30 min)",
+    price: "$100",
+    tag: "Self-pay only",
+    desc: "A 30-minute wellness recovery session combining percussion therapy (Theragun), scraping, smart cupping, red light therapy, and a PEMF mat — designed to loosen tight muscles and support recovery between workouts. This is a wellness service, not a physical therapy evaluation or treatment.",
+  },
 ];
 
 const coverageOptions = [

@@ -39,12 +39,6 @@ const physicalTherapyPricing = [
 
 const recoveryWellnessPricing = [
   {
-    service: "Movement Analysis (ClassPass · 30 min)",
-    price: "$100",
-    tag: "Self-pay only",
-    desc: "Explore your movement patterns, balance, and mobility with an AI-assisted movement scan.",
-  },
-  {
     service: "Neural Regulation (60 min)",
     price: "$150",
     tag: "Self-pay only",

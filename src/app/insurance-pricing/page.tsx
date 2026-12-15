@@ -39,17 +39,23 @@ const physicalTherapyPricing = [
 
 const recoveryWellnessPricing = [
   {
-    service: "Neural Regulation Session",
+    service: "Movement Analysis (ClassPass · 30 min)",
+    price: "$100",
+    tag: "Self-pay only",
+    desc: "Explore your movement patterns, balance, and mobility with an AI-assisted movement scan.",
+  },
+  {
+    service: "Neural Regulation (60 min)",
     price: "$150",
     tag: "Self-pay only",
     desc: "HRV-based Human System Profile™, guided recovery-focused support session, and post-session reassessment. Wellness-focused and self-pay.",
   },
-  {
-    service: "Recovery Reset Session (30 min)",
-    price: "$100",
-    tag: "Self-pay only",
-    desc: "A 30-minute wellness recovery session combining percussion therapy (Theragun), scraping, smart cupping, red light therapy, and a PEMF mat — designed to loosen tight muscles and support recovery between workouts. This is a wellness service, not a physical therapy evaluation or treatment.",
-  },
+];
+
+const recoverySessions = [
+  { name: "Recovery Reset", minutes: 30, price: 100, desc: "Theragun percussion across the major muscle groups, with pressure adjusted to your comfort." },
+  { name: "Recovery Reset + Scraping", minutes: 45, price: 125, desc: "Theragun percussion followed by heated scraping (IASTM) on tight areas. Scraping may leave temporary marks." },
+  { name: "Recovery Reset Complete", minutes: 60, price: 150, desc: "Theragun percussion, heated scraping, and smart cupping. Scraping and cupping may leave temporary marks." },
 ];
 
 const coverageOptions = [
@@ -344,6 +350,25 @@ export default function InsurancePricingPage() {
               </motion.div>
             ))}
           </div>
+          <h3 className="type-display-m text-brand-white mt-14 mb-4">Recovery Sessions (wellness)</h3>
+          <p className="type-body-l text-brand-muted max-w-3xl mb-7">
+            Your therapist works with you hands-on in a private room for the entire session.
+            A mat provides PEMF, heat, and red and near-infrared light throughout all three options.
+          </p>
+          <div className="grid md:grid-cols-3 gap-3">
+            {recoverySessions.map(({ name, minutes, price, desc }) => (
+              <article key={name} className="p-7 border border-brand-border bg-brand-black">
+                <p className="type-tag text-brand-muted">{minutes} min · Self-pay only</p>
+                <h4 className="font-body font-medium text-brand-white mt-4">{name}</h4>
+                <p className="font-display font-bold text-brand-gold text-2xl my-3">${price}</p>
+                <p className="type-body-m text-brand-muted">{desc}</p>
+              </article>
+            ))}
+          </div>
+          <p className="type-body-m text-brand-muted mt-6 max-w-3xl">
+            These sessions are for wellness and comfort. They are not medical treatment and do not include a physical therapy evaluation.
+            If you have an injury or ongoing pain, please <Link href="/book" className="text-brand-gold underline">book a physical therapy visit</Link> so we can evaluate it properly.
+          </p>
         </div>
       </section>
 

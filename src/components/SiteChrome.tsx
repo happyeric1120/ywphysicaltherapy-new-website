@@ -20,7 +20,7 @@ export default function SiteChrome({ children }: { children: React.ReactNode }) 
       >
         Skip to main content
       </a>
-      <Navbar />
+      {pathname !== "/" && <Navbar />}
       <main id="main-content" tabIndex={-1} className="flex-1">
         {children}
       </main>

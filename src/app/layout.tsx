@@ -171,9 +171,16 @@ export default function RootLayout({
           }}
         />
         <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-          strategy="afterInteractive"
-        />
+          id="ga-loader"
+          strategy="afterInteractive">
+          {`
+            if (['ywphysicaltherapy.com','www.ywphysicaltherapy.com'].includes(location.hostname)) {
+              const script = document.createElement('script');
+              script.src = 'https://www.googletagmanager.com/gtag/js?id=${GA_ID}';
+              document.head.appendChild(script);
+            }
+          `}
+        </Script>
         <Script id="ga-init" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
@@ -185,31 +192,19 @@ export default function RootLayout({
         <Script id="ga-click-events" strategy="afterInteractive">
           {`
             document.addEventListener('click', function(e) {
-              const link = e.target.closest('a');
-              if (!link || typeof gtag !== 'function') return;
-
-              const href = link.href || '';
-
-              if (href.includes('calendar.google.com') || href.includes('calendar.app.google')) {
-                gtag('event', 'book_assessment_click', {
-                  event_category: 'booking',
-                  event_label: href
-                });
+              const link = e.target.closest('a,button[data-film]');
+              if (!link || link.hasAttribute('data-review') || typeof gtag !== 'function') return;
+              const area = link.closest('[data-area]')?.dataset.area || 'site';
+              if (link.dataset.film) {
+                gtag('event','video_engagement',{cta_location:area,action:link.getAttribute('aria-pressed')==='true'?'pause':'play'});
+                return;
               }
-
-              if (href.startsWith('tel:')) {
-                gtag('event', 'phone_click', {
-                  event_category: 'contact',
-                  event_label: href
-                });
-              }
-
-              if (href.startsWith('mailto:')) {
-                gtag('event', 'email_click', {
-                  event_category: 'contact',
-                  event_label: href
-                });
-              }
+              const path = link.pathname.replace(/[/]$/, '');
+              const events = {'/book':'booking_page_click','/insurance-pricing':'pricing_click','/human-system-reset':'service_select','/physical-therapy-near-penn-station':'service_select'};
+              const event = {'calendar.google.com':'book_assessment_click','calendar.app.google':'book_assessment_click','maps.app.goo.gl':'directions_click'}[link.hostname]
+                || {'tel:':'phone_click','mailto:':'email_click'}[link.protocol]
+                || (link.origin === location.origin && events[path]);
+              if (event) gtag('event',event,{cta_location:area,event_label:link.origin === location.origin ? path : link.href.split('?')[0]});
             });
           `}
         </Script>

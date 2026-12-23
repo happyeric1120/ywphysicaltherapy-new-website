@@ -17,7 +17,6 @@ const equipmentGroups = [
     tools: [
       "Focused shockwave therapy",
       "Radial shockwave therapy",
-      "TECAR therapy",
       "Class IV laser therapy",
       "Manual therapy and IASTM tools",
     ],

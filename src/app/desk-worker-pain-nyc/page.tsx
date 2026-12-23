@@ -114,7 +114,7 @@ export default function DeskWorkerPainNYCPage() {
               inhibitions, and load transfer failures that desk work creates over years of repetition.
             </p>
             <p>
-              I use TECAR therapy and manual work to restore mobility in the restricted areas, then
+              I use manual therapy to restore mobility in the restricted areas, then
               systematically retrain the stabilizers that have stopped working. The result is a body
               that can tolerate desk work without accumulating damage — not just one that hurts less
               for a few days after treatment.

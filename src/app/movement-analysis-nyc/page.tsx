@@ -175,7 +175,7 @@ export default function MovementAnalysisNYCPage() {
                 <Link href="/shockwave-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
                   shockwave therapy
                 </Link>
-                , TECAR, corrective exercise, or a desk worker strategy designed around your actual
+                , corrective exercise, or a desk worker strategy designed around your actual
                 movement pattern.
               </p>
             </div>

@@ -118,7 +118,7 @@ export default function DeskWorkerBodyResetPage() {
                 {
                   phase: "RELEASE",
                   title: "Reduce tissue and joint barriers",
-                  desc: "Manual therapy, TECAR, laser, and shockwave may be used when clinically appropriate.",
+                  desc: "Manual therapy, laser, and shockwave may be used when clinically appropriate.",
                   href: "/shockwave-therapy-nyc",
                 },
                 {

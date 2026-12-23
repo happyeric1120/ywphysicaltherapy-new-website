@@ -1,10 +1,14 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import Navbar from "./Navbar";
+import { CareHeader } from "./Care";
 import Footer from "./Footer";
 
-export default function SiteChrome({ children }: { children: React.ReactNode }) {
+export default function SiteChrome({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   const pathname = usePathname();
   const isLandingPage = pathname.startsWith("/lp");
 
@@ -20,8 +24,19 @@ export default function SiteChrome({ children }: { children: React.ReactNode }) 
       >
         Skip to main content
       </a>
-      {pathname !== "/" && <Navbar />}
-      <main id="main-content" tabIndex={-1} className="flex-1">
+      {![
+        "",
+        "/physical-therapy-near-penn-station",
+        "/human-system-reset",
+        "/insurance-pricing",
+        "/book",
+        "/about-dr-eric-wu",
+      ].includes(pathname.replace(/\/$/, "")) && (
+        <div className="yw" key={pathname}>
+          <CareHeader />
+        </div>
+      )}
+      <main id="main-content" tabIndex={-1} className="flex-1 interior">
         {children}
       </main>
       <Footer />

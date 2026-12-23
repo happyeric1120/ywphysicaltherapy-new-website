@@ -101,7 +101,7 @@ export default function HipPainNYCPage() {
               {
                 phase: "RELEASE",
                 title: "Remove the Barriers",
-                desc: "Manual therapy, TECAR, and focused shockwave are used when soft tissue, tendon, or joint irritation is limiting normal hip mechanics.",
+                desc: "Manual therapy, and focused shockwave are used when soft tissue, tendon, or joint irritation is limiting normal hip mechanics.",
               },
               {
                 phase: "RESTORE",

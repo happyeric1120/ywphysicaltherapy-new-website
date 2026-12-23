@@ -12,7 +12,6 @@ const phaseStyles = {
 
 const devices = [
   { phase: "RELEASE" as const, name: "Focused + Radial Shockwave", desc: "Breaks down scar tissue and calcifications at depth.", href: "/shockwave-therapy-nyc" },
-  { phase: "RELEASE" as const, name: "TECAR Therapy", desc: "Deep thermal energy to accelerate tissue healing.", href: "/tecar-therapy-nyc" },
   { phase: "RELEASE" as const, name: "Class IV Laser", desc: "Photobiomodulation for inflammation and nerve pain.", href: "/laser-therapy-nyc" },
   { phase: "RELEASE" as const, name: "IASTM", desc: "Instrument-assisted soft tissue mobilization for fascial adhesions.", href: null },
   { phase: "RELEASE" as const, name: "Theragun", desc: "Percussive therapy for muscle tension and warm-up.", href: null },
@@ -80,7 +79,7 @@ export default function TechSection() {
             </h3>
             <p className="type-body-m text-brand-muted mb-6">
               The Midtown Manhattan space is intentionally compact and focused: treatment table,
-              movement floor, AI-assisted assessment tools, shockwave, TECAR, EMS, IASTM, and
+              movement floor, AI-assisted assessment tools, shockwave, EMS, IASTM, and
               corrective training equipment in one private session environment.
             </p>
             <Link href="/physical-therapy-near-penn-station" className="type-body-m text-brand-gold hover:text-brand-gold-light transition-colors">

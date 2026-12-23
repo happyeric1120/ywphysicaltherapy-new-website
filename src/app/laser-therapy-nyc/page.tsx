@@ -168,10 +168,6 @@ export default function LaserTherapyNYCPage() {
             <Link href="/shockwave-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
               shockwave therapy
             </Link>{" "}
-            and{" "}
-            <Link href="/tecar-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-              TECAR therapy
-            </Link>{" "}
             as part of the{" "}
             <Link href="/physical-therapy-near-penn-station" className="text-brand-gold hover:text-brand-gold-light transition-colors">
               Human System Reset™ method

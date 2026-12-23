@@ -1,4 +1,4 @@
-import Link from "next/link";
+import {CareHeader} from "@/components/Care";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -31,14 +31,6 @@ const pt = "/physical-therapy-near-penn-station/",
   bio = "/about-dr-eric-wu/",
   pricing = "/insurance-pricing/";
 const maps = "https://maps.app.goo.gl/o1A2ubZQXV9teScC6";
-const menu = (
-  <>
-    <a href={pt}>Physical Therapy</a>
-    <a href={reset}>Recovery & Wellness</a>
-    <a href={bio}>About</a>
-    <a href={pricing}>Pricing</a>
-  </>
-);
 const steps = [
   ["Reveal", "movement_assessment", "Measure how you move."],
   ["Release", "shockwave_with_pt", "Address barriers to movement."],
@@ -62,24 +54,7 @@ const reviews = [
 export default function HomePage() {
   return (
     <div className="yw">
-      <header data-area="nav">
-        <Link className="mark" href="/">
-          YW{" "}
-          <small>
-            Physical
-            <br />
-            Therapy
-          </small>
-        </Link>
-        <nav>{menu}</nav>
-        <a className="pill" href="/book/">
-          Book ↗
-        </a>
-        <details>
-          <summary>Menu</summary>
-          <div>{menu}</div>
-        </details>
-      </header>
+      <CareHeader/>
       <section className="hero" data-area="hero">
         <Film label="Knee assessment, laser and exercise demonstration" />
         <div className="lead">
@@ -106,7 +81,7 @@ export default function HomePage() {
           ★ 5.0 on Google
         </a>
         <span>One clinician, start to finish</span>
-        <span>No packages, nothing à la carte</span>
+        <a href={pricing}>See pricing →</a>
       </aside>
       <section className="pad light" data-area="paths">
         <span className="tag">Choose your care</span>
@@ -152,7 +127,7 @@ export default function HomePage() {
           </h2>
           <p>
             We start with assessment. In physical therapy, your plan may include
-            hands-on care, shockwave, TECAR or laser.
+            hands-on care, shockwave, or laser.
           </p>
           <p>
             Full sessions close with a guided reset. Compression boots, red
@@ -187,17 +162,16 @@ export default function HomePage() {
         <div>
           <span className="tag">Treatment technology</span>
           <h2>
-            The full toolbox.
+            Tools selected
             <br />
-            <i>One price.</i>
+            <i>for your visit.</i>
           </h2>
-          <p>Your assessment guides tool selection. No per-item charges.</p>
+          <p>Your assessment guides tool selection.</p>
           <a href={pricing}>View pricing →</a>
         </div>
         <div className="tools">
           {[
             ["Focused & radial shockwave", "shockwave-therapy-nyc"],
-            ["TECAR therapy", "tecar-therapy-nyc"],
             ["Class IV laser", "laser-therapy-nyc"],
             ["Compex EMS", "compex-ems-nyc"],
             ["Compression boots & red light", "human-system-reset"],

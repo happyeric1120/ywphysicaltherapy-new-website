@@ -27,7 +27,7 @@ const phases = [
     num: "02",
     phase: "RELEASE",
     tagline: "Remove restrictions",
-    desc: "Shockwave, TECAR, laser, and manual therapy may support tissue recovery, mobility, and comfort when appropriate.",
+    desc: "Shockwave, laser, and manual therapy may support tissue recovery, mobility, and comfort when appropriate.",
   },
   {
     num: "03",
@@ -777,7 +777,7 @@ export default function LandingPage() {
                 {[
                   "One-on-one, every session — no exceptions",
                   "AI-assisted movement analysis (Revenite)",
-                  "Advanced technologies: shockwave, TECAR, Class IV laser",
+                  "Advanced technologies: shockwave, Class IV laser",
                   "PhD-level movement science and research background",
                   "224 W 35th St #301-5 · 2 blocks from Penn Station",
                 ].map((item, i) => (

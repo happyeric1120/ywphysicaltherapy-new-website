@@ -95,7 +95,7 @@ export default function SportsInjuryNYCPage() {
               },
               {
                 title: "Advanced Tissue Healing",
-                desc: "Focused shockwave for tendon regeneration, TECAR for muscle healing, Class IV laser for neural pain and inflammation — deployed strategically, not randomly.",
+                desc: "Hands-on care or Class IV laser may be selected for pain relief after assessment.",
               },
               {
                 title: "Sport-Specific Movement Retraining",

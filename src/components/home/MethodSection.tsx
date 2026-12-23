@@ -18,7 +18,7 @@ const steps = [
     chinese: "解除限制",
     tagline: "Reduce mechanical barriers to movement.",
     copy: "Targeted hands-on care and recovery technology help address tissue irritability, stiffness, and restrictions when appropriate.",
-    tags: ["Manual Therapy", "Focused Shockwave", "Radial Shockwave", "TECAR Therapy", "Class IV Laser"],
+    tags: ["Manual Therapy", "Focused Shockwave", "Radial Shockwave", "Class IV Laser"],
   },
   {
     number: "03",

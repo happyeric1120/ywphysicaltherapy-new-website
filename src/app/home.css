@@ -36,7 +36,7 @@
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
-.yw details {
+.yw header details {
   display: none;
 }
 .yw .pill {
@@ -236,13 +236,13 @@
   .yw nav {
     display: none;
   }
-  .yw details {
+  .yw header details {
     display: block;
   }
-  .yw summary {
+  .yw header summary {
     cursor: pointer;
   }
-  .yw details div {
+  .yw header details div {
     position: absolute;
     top: 100%;
     left: 0;
@@ -346,5 +346,136 @@
   }
 }
 main:has(.yw) + footer a {
+  overflow-wrap: anywhere;
+}
+
+.care .intro {
+  padding: 4vw 6% 6%;
+  grid-template-columns: 1.15fr 1fr;
+}
+.care .intro h1 {
+  font-size: clamp(46px, 6vw, 115px);
+}
+.care figure {
+  position: relative;
+}
+.care figcaption {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  font-size: 11px;
+  background: #181411bd;
+  padding: 4px 9px;
+  color: white;
+}
+.care .intro .film,
+.care .intro img {
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 32%;
+}
+.care section details {
+  border-top: 1px solid #93897b80;
+}
+.care section summary {
+  cursor: pointer;
+  padding: 20px 0;
+  font-weight: 500;
+}
+.care section details p {
+  max-width: 72ch;
+  margin-top: 0;
+}
+.care .rate {
+  float: right;
+  margin-left: 10px;
+  font-weight: 700;
+}
+.care .light .tools a {
+  border-color: #93897b80;
+}
+.care .tools a {
+  font-size: clamp(17px, 1.35vw, 26px);
+}
+.care .pad h2 {
+  font-size: clamp(36px, 3.7vw, 80px);
+}
+.care .light a:not(.pill) {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.care .pad {
+  padding-block: 5vw;
+}
+.care .info {
+  border-left: 1px solid #ff9865;
+  padding-left: 8%;
+}
+.care .info a {
+  color: var(--hot);
+}
+@media (max-width: 850px) {
+  .care .intro {
+    grid-template-columns: 1fr;
+    padding-block: 42px 0;
+    gap: 36px;
+  }
+  .care .intro figure {
+    margin-inline: -6.8%;
+  }
+  .care .intro .film {
+    aspect-ratio: 1.2;
+  }
+  .care .intro h1 {
+    font-size: clamp(42px, 11vw, 72px);
+  }
+  .care .pad {
+    padding-block: 44px;
+  }
+  .care .info {
+    margin-bottom: 40px;
+  }
+  .care aside {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .care .intro img {
+    max-height: 450px;
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 850px) {
+  .care .intro > .tools {
+    padding-bottom: 34px;
+  }
+}
+
+.interior {
+  --color-brand-surface: #f6f2eb;
+  --color-brand-gold: #963c17;
+  --color-brand-gold-light: #953606;
+}
+.interior :is(.type-display-l, .type-display-m, .legal-content h2),
+.care.service h1 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.07;
+}
+.care.service h1 {
+  font-size: clamp(38px, 4.6vw, 82px);
+  text-wrap: balance;
+}
+.interior article > header.border-b,
+.interior .journal {
+  background: #151411;
+  color: white;
+  padding-block: clamp(48px, 7vw, 120px);
+  --color-brand-white: #fff;
+  --color-brand-muted: #eee8dc;
+  --color-brand-gold: #ff9865;
+}
+footer a {
   overflow-wrap: anywhere;
 }

@@ -22,7 +22,7 @@ export default function BlogPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative pt-32 pb-20 md:pt-40 md:pb-24 bg-brand-black">
+      <section className="journal relative pt-32 pb-20 md:pt-40 md:pb-24 bg-brand-black">
         <div className="max-w-5xl mx-auto px-6">
           <p className="type-label text-brand-gold mb-5">Knowledge Base</p>
           <h1 className="type-display-l text-brand-white mb-6">PT Insights & Resources</h1>

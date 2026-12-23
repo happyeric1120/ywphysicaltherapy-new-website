@@ -1,6 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { usePathname } from "next/navigation";
+import Film from "./home/Film";
 import BookingButton from "@/components/BookingButton";
 import Link from "next/link";
 
@@ -27,7 +29,6 @@ interface Props {
 export default function ServicePageShell({
   eyebrow,
   h1,
-  heroTagline,
   lead,
   phase,
   children,
@@ -36,71 +37,46 @@ export default function ServicePageShell({
   bookingUrl,
   showPainMovementLink = true,
 }: Props) {
+  const path = usePathname().replace(/[/]$/, "");
+  const clips: Record<string, string> = {
+    "/knee-pain-nyc": "knee_runner",
+    "/sports-injury-nyc": "running_recovered",
+    "/laser-therapy-nyc": "laser",
+    "/focused-shockwave-vs-radial-shockwave": "shockwave_with_pt",
+    "/desk-worker-pain-nyc": "neck_desk",
+    "/desk-worker-body-reset": "neck_desk",
+    "/neck-pain-nyc": "neck_desk",
+    "/hip-pain-nyc": "exercise",
+    "/compex-ems-nyc": "exercise",
+  };
+  const film = clips[path] || "movement_assessment";
   return (
     <>
-      {/* Hero */}
-      <section className="grain gold-glow relative pt-32 pb-20 md:pt-44 md:pb-28 bg-brand-black overflow-hidden text-center">
-        <div className="absolute inset-0 bg-brand-black" />
-        <div className="relative z-10 max-w-4xl mx-auto px-6">
-          <motion.p
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="type-label text-brand-gold mb-5"
-          >
-            {phase ? `${phaseLabel[phase]} · Human System Reset™` : eyebrow}
-          </motion.p>
-
-          {heroTagline && (
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.08 }}
-              className="font-display font-900 italic text-brand-gold mb-4"
-              style={{ fontSize: "clamp(20px, 2.5vw, 30px)" }}
-            >
-              {heroTagline}
-            </motion.p>
-          )}
-
-          <motion.h1
-            initial={{ opacity: 0, y: 22 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.75, delay: 0.12 }}
-            className="type-display-l text-brand-white mb-6"
-          >
-            {h1}
-          </motion.h1>
-
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.22 }}
-            className="type-body-l text-brand-muted max-w-2xl mx-auto mb-10"
-          >
-            {lead}
-          </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.32 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center"
-          >
-            <BookingButton variant="primary" label="Book a Consultation" href={bookingUrl} />
+      <div className="yw care service" data-area="service">
+        <section className="pair intro">
+          <div>
+            <span className="tag">{phase ? phaseLabel[phase] : eyebrow}</span>
+            <h1>{h1}</h1>
+            <p>{lead}</p>
+            <BookingButton
+              label="Book a consultation ↗"
+              className="pill"
+              href={bookingUrl}
+            />
             {showPainMovementLink && (
-              <Link
-                href="/physical-therapy-near-penn-station"
-                className="inline-block font-body font-medium text-sm tracking-wide px-7 py-3 border border-brand-white/20 text-brand-white hover:border-brand-gold hover:text-brand-gold transition-all duration-300"
-                style={{ borderRadius: "2px" }}
-              >
-                See Body Reset
-              </Link>
+              <p>
+                <Link href="/physical-therapy-near-penn-station/">
+                  Explore physical therapy →
+                </Link>
+              </p>
             )}
-          </motion.div>
-        </div>
-      </section>
-
+          </div>
+          <figure>
+            <Film name={film} label={film.replaceAll("_", " ")} />
+            <figcaption>AI-generated demonstration</figcaption>
+          </figure>
+        </section>
+      </div>
       {/* Page-specific content */}
       {children}
 
@@ -175,8 +151,9 @@ export default function ServicePageShell({
             transition={{ delay: 0.14 }}
             className="type-body-l text-brand-muted mb-10 max-w-xl mx-auto"
           >
-            One-on-one care at 224 W 35th St, Midtown Manhattan — two blocks from Penn Station.
-            No aides, no handoffs — just Dr. Wu from assessment to discharge.
+            One-on-one care at 224 W 35th St, Midtown Manhattan — two blocks
+            from Penn Station. No aides, no handoffs — just Dr. Wu from
+            assessment to discharge.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -185,7 +162,11 @@ export default function ServicePageShell({
             transition={{ delay: 0.2 }}
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
-            <BookingButton variant="primary" label="Book Your Session" href={bookingUrl} />
+            <BookingButton
+              variant="primary"
+              label="Book Your Session"
+              href={bookingUrl}
+            />
             <Link
               href="/insurance-pricing"
               className="inline-block font-body font-medium text-sm tracking-wide px-7 py-3 border border-brand-white/20 text-brand-white hover:border-brand-gold hover:text-brand-gold transition-all duration-300"

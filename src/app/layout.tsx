@@ -128,7 +128,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Physical Therapy in Midtown Manhattan Near Penn Station | YW Physical Therapy",
   description:
-    "One-on-one physical therapy in Midtown Manhattan using the Human System Reset™ method. Shockwave, TECAR, Class IV Laser, and AI-guided assessment near Penn Station.",
+    "One-on-one physical therapy in Midtown Manhattan using the Human System Reset™ method. Shockwave, Class IV Laser, and AI-guided assessment near Penn Station.",
   alternates: {
     canonical: "https://ywphysicaltherapy.com",
   },

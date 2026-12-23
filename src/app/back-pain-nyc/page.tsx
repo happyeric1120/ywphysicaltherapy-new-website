@@ -133,8 +133,8 @@ export default function BackPainNYCPage() {
               {
                 phase: "RELEASE",
                 title: "Remove the Barriers",
-                desc: "TECAR therapy for deep tissue healing, focused shockwave for fascial and muscle tissue, Class IV laser for neural inflammation, and manual therapy to restore joint mobility.",
-                link: "/tecar-therapy-nyc",
+                desc: "Hands-on care or Class IV laser may be selected for pain relief after assessment.",
+                link: "/laser-therapy-nyc",
               },
               {
                 phase: "RESTORE",
@@ -163,14 +163,10 @@ export default function BackPainNYCPage() {
           </div>
           <p className="type-body-m text-brand-muted mt-8 max-w-3xl">
             Back pain treatment may include{" "}
-            <Link href="/tecar-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-              TECAR therapy
-            </Link>
-            ,{" "}
             <Link href="/shockwave-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
               focused shockwave
             </Link>
-            , and{" "}
+            {" "}and{" "}
             <Link href="/laser-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
               Class IV laser
             </Link>{" "}

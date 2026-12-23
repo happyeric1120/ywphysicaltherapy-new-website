@@ -9,6 +9,7 @@ const pt = "/physical-therapy-near-penn-station/",
   pricing = "/insurance-pricing/";
 const menu = (
   <>
+    <a className="featured-link" href="/shockwave-therapy-nyc/">Shockwave Therapy</a>
     <a href={pt}>Physical Therapy</a>
     <a href={reset}>Recovery & Wellness</a>
     <a href={bio}>About</a>

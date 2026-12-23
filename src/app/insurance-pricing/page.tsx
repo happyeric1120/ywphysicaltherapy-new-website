@@ -50,7 +50,7 @@ export default function Pricing() {
       <section className="pad light" id="pt">
         <h2>Physical Therapy</h2>
         <p>
-          First shockwave visit including evaluation, $200. Follow-up shockwave
+          <a href="/shockwave-therapy-nyc/">First shockwave visit</a> including evaluation, $200. Follow-up shockwave
           care is $150 per treatment area. The $60 option excludes focused
           shockwave.
         </p>

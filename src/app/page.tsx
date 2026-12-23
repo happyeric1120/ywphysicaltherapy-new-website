@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Physical Therapy, Movement Analysis & Recovery NYC | YW Physical Therapy",
+    "Physical Therapy & Shockwave Therapy in Midtown NYC | YW Physical Therapy",
   description:
     "One-on-one physical therapy, AI Movement Analysis, shockwave therapy, and recovery-focused Human System Reset™ services in Midtown Manhattan.",
   keywords:
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://ywphysicaltherapy.com",
   },
   openGraph: {
-    title: "Human System Reset™ | YW Physical Therapy NYC",
+    title: "Physical Therapy & Shockwave Therapy | YW Physical Therapy NYC",
     description:
       "A Midtown Manhattan clinic for pain, recovery, movement analysis, shockwave therapy, and progress tracking.",
     url: "https://ywphysicaltherapy.com",
@@ -65,14 +65,13 @@ export default function HomePage() {
             <i>measurement.</i>
           </h1>
           <p>
-            One-on-one physical therapy and recovery, guided by clinical
-            assessment and AI movement analysis.
+            One-on-one physical therapy, focused and radial shockwave therapy, and recovery near Penn Station.
           </p>
           <div className="actions">
             <a className="pill" href={BOOKING_URL}>
               Book an assessment ↗
             </a>
-            <a href="#session">See how a session works ↓</a>
+            <a href="/shockwave-therapy-nyc/">Explore shockwave therapy →</a>
           </div>
         </div>
       </section>
@@ -83,13 +82,22 @@ export default function HomePage() {
         <span>One clinician, start to finish</span>
         <a href={pricing}>See pricing →</a>
       </aside>
+      <section className="pair feature" data-area="shockwave-feature">
+          <figure className="sw-demo"><Film name="shockwave_with_pt" label="Shockwave therapy"/><figcaption>AI-generated demonstration</figcaption></figure>
+          <div className="pad"><span className="tag">Physical Therapy · Midtown NYC</span>
+          <h2>Shockwave<br/><i>therapy.</i></h2>
+          <p>Dr. Wu assesses your pain and movement before choosing focused or radial shockwave therapy.</p>
+          <p>First visit $200 including evaluation.<br/>Follow-ups $150 per treatment area.</p>
+          <a className="pill" href="/shockwave-therapy-nyc/">Explore shockwave care ↗</a>
+          <p><a href="/shockwave-plantar-fasciitis-nyc/">Heel pain →</a>　<a href="/shockwave-tendon-pain-nyc/">Tendon pain →</a></p>
+          </div></section>
       <section className="pad light" data-area="paths">
         <span className="tag">Choose your care</span>
         <div className="pair paths">
           {[
             [
               pt,
-              "shockwave_with_pt",
+              "movement_assessment",
               "Physical Therapy",
               "For pain and injury in your neck, back, shoulder, knee or tendons.",
             ],

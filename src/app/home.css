@@ -479,3 +479,8 @@ main:has(.yw) + footer a {
 footer a {
   overflow-wrap: anywhere;
 }
+.yw .featured-link{color:var(--hot)}
+.yw .sw-demo{height:100%;position:relative}
+.yw .sw-demo figcaption{position:absolute;bottom:14px;left:12px;background:#151411bd;color:white;padding:4px 8px;font-size:11px}
+.yw .service .actions,.yw.service .actions{flex-wrap:wrap;gap:16px}
+@media(max-width:1050px){.yw header nav{display:none}.yw header details{display:block}.yw header summary{cursor:pointer}.yw header details div{position:absolute;inset:100% 0 auto;background:#151411;padding:4% 6%;display:grid;gap:22px}}

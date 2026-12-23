@@ -1,6 +1,7 @@
 "use client";
 
-import { useRef } from "react";
+import Film from "../home/Film";
+import { useRef, useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useGSAP } from "@gsap/react";
@@ -99,6 +100,16 @@ function TreatmentImage({
 
 export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingPageData }) {
   const rootRef = useRef<HTMLDivElement>(null);
+  const [showDock, setShowDock] = useState(false);
+  useEffect(() => {
+    const action = rootRef.current?.querySelector(".intro .pill");
+    if (!action) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      setShowDock(entry.boundingClientRect.bottom <= 0);
+    });
+    observer.observe(action);
+    return () => observer.disconnect();
+  }, []);
   const treatmentImages = page.steps.flatMap((step) =>
     step.image ? [{ ...step.image, label: step.label, number: step.number }] : []
   );
@@ -108,14 +119,6 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
       const media = gsap.matchMedia();
 
       media.add("(prefers-reduced-motion: no-preference)", () => {
-        gsap.from("[data-hero-reveal]", {
-          opacity: 0,
-          y: 30,
-          duration: 0.85,
-          stagger: 0.1,
-          ease: "power3.out",
-        });
-
         gsap.utils.toArray<HTMLElement>("[data-scroll-reveal]").forEach((element) => {
           gsap.from(element, {
             opacity: 0,
@@ -137,86 +140,20 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
   );
 
   return (
-    <div ref={rootRef} className="overflow-clip bg-white text-[#101114]">
-      <section className="relative min-h-[calc(100svh-4rem)] overflow-hidden border-b border-black/10 bg-[#f6f2eb] pt-10 sm:pt-14">
-        <div className="absolute inset-y-0 right-0 hidden w-[46%] lg:block" aria-hidden="true">
-          {treatmentImages.length >= 3 ? (
-            <div className="grid h-full grid-cols-[1.15fr_0.85fr] grid-rows-2 gap-1 bg-white">
-              <div className="relative row-span-2 overflow-hidden">
-                <Image
-                  src={treatmentImages[0].src}
-                  alt=""
-                  fill
-                  priority
-                  sizes="28vw"
-                  className="object-cover"
-                />
-              </div>
-              {treatmentImages.slice(1, 3).map((image, index) => (
-                <div key={image.src} className="relative overflow-hidden">
-                  <Image
-                    src={image.src}
-                    alt=""
-                    fill
-                    priority={index === 0}
-                    sizes="18vw"
-                    className="object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-          ) : (
-            <Image
-              src="/assets/focused-shockwave-hero-bg.jpg"
-              alt=""
-              fill
-              priority
-              sizes="46vw"
-              className="object-cover object-center grayscale-[15%]"
-            />
-          )}
-          <div className="absolute inset-0 bg-gradient-to-r from-white via-white/35 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
-        </div>
-
-        <div className="relative z-10 mx-auto flex min-h-[calc(100svh-8rem)] max-w-7xl items-center px-6 pb-20">
-          <div className="max-w-4xl lg:max-w-[57%]">
-            <p data-hero-reveal className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#a6441d] sm:text-xs">
-              {page.eyebrow}
-            </p>
-            <h1
-              data-hero-reveal
-              className="mt-6 max-w-[12ch] text-balance font-serif text-[clamp(2.45rem,6vw,6rem)] font-normal leading-[0.92] tracking-[-0.065em]"
-            >
-              {page.h1}
-            </h1>
-            <p data-hero-reveal className="mt-7 font-display text-xl font-bold tracking-[-0.03em] text-[#a6441d] sm:text-2xl">
-              More Than Just Shockwave.
-            </p>
-            <p data-hero-reveal className="mt-5 max-w-2xl text-pretty text-base leading-7 text-[#61666e] sm:text-lg sm:leading-8">
-              {page.heroDescription}
-            </p>
-            <div data-hero-reveal className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <BookingButton
-                label="Book a Shockwave Evaluation"
-                className="w-full justify-center !bg-[#a6441d] !px-7 !py-3.5 !text-white hover:!bg-[#803212] sm:w-auto"
-              />
-              <a
-                href="#approach"
-                className="inline-flex min-h-11 items-center justify-center rounded-full border border-black/20 px-7 py-3 font-body text-sm font-medium transition-colors hover:border-black/50"
-              >
-                See If Shockwave May Fit
-              </a>
-            </div>
-            <div data-hero-reveal className="mt-8 flex flex-wrap gap-x-6 gap-y-2 font-mono text-[10px] uppercase tracking-[0.15em] text-[#61666e]">
-              <span>Midtown Manhattan</span>
-              <span>Near Penn Station</span>
-              <span>PT-led care</span>
-            </div>
+    <div ref={rootRef} data-area="shockwave-content" className="overflow-clip bg-white text-[#101114]">
+      <div className="yw care service" data-area="shockwave-hero">
+        <section className="pair intro">
+          <div>
+            <span className="tag">Midtown Manhattan · Near Penn Station</span>
+            <h1>{page.h1}</h1>
+            <p>{page.key==="general"?"Dr. Wu evaluates your symptoms and movement to determine whether focused or radial shockwave therapy fits your care.":page.heroDescription}</p>
+            <p><strong>$200 first visit</strong> · Evaluation and one area<br/>$150 per area for follow-ups · Self-pay</p>
+            <div className="actions"><BookingButton label="Book a shockwave evaluation ↗" className="pill"/><a href="#shockwave-pricing-heading">See pricing ↓</a></div>
+            <p><Link href="/focused-shockwave-vs-radial-shockwave/">Compare focused and radial shockwave →</Link></p>
           </div>
-        </div>
-      </section>
-
+          {page.key==="general" || !treatmentImages[2]? <figure><Film name="shockwave_with_pt" label="Shockwave therapy"/><figcaption>AI-generated demonstration</figcaption></figure>:<figure><Image src={treatmentImages[2].src} width={800} height={800} priority alt={treatmentImages[2].alt}/><figcaption>Treatment illustration</figcaption></figure>}
+        </section>
+      </div>
       <section className="border-b border-black/10 bg-[#f6f2eb] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-6">
           <div data-scroll-reveal className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
@@ -238,7 +175,7 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
                   key={condition.href}
                   href={condition.href}
                   aria-current={active ? "page" : undefined}
-                  className={`group min-h-36 p-5 transition-colors ${active ? "bg-[#a6441d] text-white" : "bg-white hover:bg-[#edf3ff]"}`}
+                  className={`group min-h-36 p-5 transition-colors ${active ? "bg-[#a6441d] text-white" : "bg-white hover:bg-[#fff1e7]"}`}
                 >
                   <span className={`font-mono text-[9px] uppercase tracking-[0.16em] ${active ? "text-white/65" : "text-[#a6441d]"}`}>
                     {active ? "Current page" : "Explore"}
@@ -271,7 +208,7 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
           <div className="mx-auto max-w-7xl px-6">
             <div className="mb-5 flex items-end justify-between gap-5">
               <div>
-                <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[#6ba6ff]">Real care · Real clinic</p>
+                <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[#ff9865]">Real care · Real clinic</p>
                 <h2 className="mt-2 font-display text-2xl font-bold tracking-[-0.04em] sm:text-3xl">See the full care sequence.</h2>
               </div>
               <a href="#approach" className="hidden text-sm font-medium text-white/70 hover:text-white sm:block">
@@ -306,7 +243,7 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
             <div>
               <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#a6441d]">Transparent pricing</p>
               <h2 id="shockwave-pricing-heading" className="mt-5 max-w-[11ch] text-balance font-display text-[clamp(2.8rem,5.5vw,5.8rem)] font-bold leading-[0.92] tracking-[-0.065em]">
-                One area. One clear price.
+                Shockwave pricing
               </h2>
             </div>
             <p className="max-w-2xl text-pretty text-lg leading-8 text-[#61666e]">
@@ -318,7 +255,7 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
             <article data-scroll-reveal className="border border-black/10 bg-[#101114] p-7 text-white sm:p-10">
               <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-start">
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#6ba6ff]">Follow-up shockwave care</p>
+                  <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#ff9865]">Follow-up shockwave care</p>
                   <h3 className="mt-3 font-display text-3xl font-bold tracking-[-0.045em]">One treatment area</h3>
                 </div>
                 <p className="font-display text-6xl font-bold tracking-[-0.07em]">$150</p>
@@ -331,14 +268,14 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
                   "Rapid Release and guided exercise",
                 ].map((item) => (
                   <div key={item} className="bg-[#101114] px-4 py-4 text-sm text-white/75">
-                    <span className="mr-2 text-[#6ba6ff]" aria-hidden="true">✓</span>{item}
+                    <span className="mr-2 text-[#ff9865]" aria-hidden="true">✓</span>{item}
                   </div>
                 ))}
               </div>
             </article>
 
             <div className="grid gap-4">
-              <article data-scroll-reveal className="border border-[#a6441d]/25 bg-[#edf3ff] p-7 sm:p-8">
+              <article data-scroll-reveal className="border border-[#a6441d]/25 bg-[#fff1e7] p-7 sm:p-8">
                 <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#a6441d]">Your first visit</p>
                 <div className="mt-3 flex items-baseline justify-between gap-5">
                   <h3 className="font-display text-2xl font-bold tracking-[-0.04em]">Evaluation + one area</h3>
@@ -361,7 +298,7 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
         <div className="mx-auto max-w-7xl px-6">
           <div data-scroll-reveal className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
             <div>
-              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#6ba6ff]">Google Reviews</p>
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#ff9865]">Google Reviews</p>
               <h2 id="shockwave-reviews-heading" className="mt-5 max-w-[12ch] text-balance font-display text-[clamp(2.7rem,5vw,5rem)] font-bold leading-[0.95] tracking-[-0.06em]">
                 What patients noticed.
               </h2>
@@ -373,7 +310,7 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
           <div className="mt-12 grid gap-4 lg:grid-cols-2">
             {shockwaveReviews.map((review) => (
               <blockquote key={review.name} data-scroll-reveal className="border border-white/15 bg-white/[0.035] p-7 sm:p-9">
-                <p className="text-lg tracking-[0.08em] text-[#6ba6ff]" aria-label="5 out of 5 stars">★★★★★</p>
+                <p className="text-lg tracking-[0.08em] text-[#ff9865]" aria-label="5 out of 5 stars">★★★★★</p>
                 <p className="mt-6 text-pretty font-display text-2xl font-bold leading-9 tracking-[-0.035em]">“{review.quote}”</p>
                 <footer className="mt-7 border-t border-white/15 pt-5">
                   <cite className="not-italic text-sm font-medium">{review.name}</cite>
@@ -514,7 +451,7 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
                 />
               </div>
               <div className="p-7 sm:p-9">
-                <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#6ba6ff]">Focused shockwave · Target the area</p>
+                <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#ff9865]">Focused shockwave · Target the area</p>
                 <h3 className="mt-4 font-display text-3xl font-bold tracking-[-0.045em]">More localized targeting.</h3>
                 <p className="mt-4 text-base leading-7 text-white/65">
                   Focused shockwave allows treatment to be directed toward a more localized and potentially deeper target when the assessment identifies a specific treatment site.
@@ -528,7 +465,7 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
       <section className="border-b border-black/10 bg-[#101114] py-20 text-white sm:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[1fr_1fr] lg:items-center">
           <div data-scroll-reveal>
-            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#6ba6ff]">Why YW Physical Therapy</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#ff9865]">Why YW Physical Therapy</p>
             <h2 className="mt-5 max-w-[11ch] text-balance font-display text-[clamp(2.7rem,5.4vw,5.6rem)] font-bold leading-[0.94] tracking-[-0.065em]">
               Technology is only part of the treatment.
             </h2>
@@ -618,7 +555,7 @@ export default function ShockwaveLandingPage({ page }: { page: ShockwaveLandingP
         </div>
       </section>
 
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-black/10 bg-white/95 p-3 shadow-[0_-10px_35px_rgba(0,0,0,0.08)] backdrop-blur-md md:hidden">
+      <div hidden={!showDock} data-area="shockwave-mobile" className="fixed inset-x-0 bottom-0 z-40 border-t border-black/10 bg-white/95 p-3 shadow-[0_-10px_35px_rgba(0,0,0,0.08)] backdrop-blur-md md:hidden">
         <BookingButton
           label="Book Evaluation"
           className="flex w-full justify-center !bg-[#a6441d] !py-3 !text-white hover:!bg-[#803212]"

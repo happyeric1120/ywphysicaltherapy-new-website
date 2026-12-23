@@ -1,4 +1,5 @@
-import {CareHeader} from "@/components/Care";
+import ClinicianLink from "@/components/ClinicianLink";
+import { CareHeader } from "@/components/Care";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -54,24 +55,25 @@ const reviews = [
 export default function HomePage() {
   return (
     <div className="yw">
-      <CareHeader/>
+      <CareHeader />
       <section className="hero" data-area="hero">
         <Film label="Knee assessment, laser and exercise demonstration" />
         <div className="lead">
           <span className="tag">Midtown Manhattan · Near Penn Station</span>
           <h1>
-            Start with
+            Move beyond
             <br />
-            <i>measurement.</i>
+            <i>persistent pain.</i>
           </h1>
           <p>
-            One-on-one physical therapy, focused and radial shockwave therapy, and recovery near Penn Station.
+            Focused and radial shockwave therapy and one-on-one physical therapy
+            with Dr. Wu in Midtown Manhattan.
           </p>
           <div className="actions">
-            <a className="pill" href={BOOKING_URL}>
-              Book an assessment ↗
+            <a className="pill" href="/shockwave-therapy-nyc/">
+              Shockwave therapy · $200 first visit →
             </a>
-            <a href="/shockwave-therapy-nyc/">Explore shockwave therapy →</a>
+            <a href={BOOKING_URL}>Book a PT evaluation ↗</a>
           </div>
         </div>
       </section>
@@ -82,15 +84,72 @@ export default function HomePage() {
         <span>One clinician, start to finish</span>
         <a href={pricing}>See pricing →</a>
       </aside>
+      <section data-area="concerns" className="light concerns">
+        <div>
+          <h2>What brings you in?</h2>
+          <ClinicianLink />
+        </div>
+        <div className="concern-links">
+          {[
+            ["Heel pain", "shockwave-plantar-fasciitis-nyc"],
+            ["Tendon pain", "shockwave-tendon-pain-nyc"],
+            ["Knee pain", "knee-pain-nyc"],
+            ["Shoulder pain", "shoulder-pain-nyc"],
+            ["Back pain", "back-pain-nyc"],
+            ["Neck pain", "neck-pain-nyc"],
+            ["Hip pain", "hip-pain-nyc"],
+            ["Sports injury", "sports-injury-nyc"],
+            ["Recovery", "human-system-reset"],
+          ].map(([label, path]) => (
+            <a key={path} href={"/" + path + "/"}>
+              {label}
+              <span>↗</span>
+            </a>
+          ))}
+        </div>
+      </section>
       <section className="pair feature" data-area="shockwave-feature">
-          <figure className="sw-demo"><Film name="shockwave_with_pt" label="Shockwave therapy"/><figcaption>AI-generated demonstration</figcaption></figure>
-          <div className="pad"><span className="tag">Physical Therapy · Midtown NYC</span>
-          <h2>Shockwave<br/><i>therapy.</i></h2>
-          <p>Dr. Wu assesses your pain and movement before choosing focused or radial shockwave therapy.</p>
-          <p>First visit $200 including evaluation.<br/>Follow-ups $150 per treatment area.</p>
-          <a className="pill" href="/shockwave-therapy-nyc/">Explore shockwave care ↗</a>
-          <p><a href="/shockwave-plantar-fasciitis-nyc/">Heel pain →</a>　<a href="/shockwave-tendon-pain-nyc/">Tendon pain →</a></p>
-          </div></section>
+        <figure className="sw-demo">
+          <Film name="shockwave_with_pt" label="Shockwave therapy" />
+          <figcaption>AI-generated demonstration</figcaption>
+        </figure>
+        <div className="pad">
+          <span className="tag">Physical Therapy · Midtown NYC</span>
+          <h2>
+            Shockwave
+            <br />
+            <i>therapy.</i>
+          </h2>
+          <p>
+            Dr. Wu assesses your pain and movement before choosing focused or
+            radial shockwave therapy.
+          </p>
+          <p>
+            Self-pay · $200 including evaluation and one area.
+            <br />
+            Follow-ups $150 per treatment area.
+          </p>
+          <a className="pill" href="/shockwave-therapy-nyc/">
+            Explore shockwave care ↗
+          </a>
+        </div>
+      </section>
+      <section className="pad light" data-area="reviews">
+        <a className="tag" data-review href={maps}>
+          ★ 5.0 on Google ↗
+        </a>
+        <div className="quotes">
+          {reviews.map(([author, text]) => (
+            <blockquote key={author}>
+              “{text}”<strong>{author}</strong>
+            </blockquote>
+          ))}
+        </div>
+        <small>
+          Individual experiences and results may vary. Testimonials reflect
+          personal experiences and are not a guarantee of future outcomes.
+        </small>
+      </section>
       <section className="pad light" data-area="paths">
         <span className="tag">Choose your care</span>
         <div className="pair paths">
@@ -147,7 +206,7 @@ export default function HomePage() {
         </div>
       </section>
       <section className="pad light" data-area="method">
-        <h2>The 4R Framework</h2>
+        <h2>Start with measurement.</h2>
         <div className="quad">
           {steps.map(([title, img, copy], i) => (
             <div key={img}>
@@ -231,22 +290,6 @@ export default function HomePage() {
           ))}
         </div>
         <small>AI-generated demonstrations. No patients shown.</small>
-      </section>
-      <section className="pad light" data-area="reviews">
-        <a className="tag" data-review href={maps}>
-          ★ 5.0 on Google ↗
-        </a>
-        <div className="quotes">
-          {reviews.map(([author, text]) => (
-            <blockquote key={author}>
-              “{text}”<strong>{author}</strong>
-            </blockquote>
-          ))}
-        </div>
-        <small>
-          Individual experiences and results may vary. Testimonials reflect
-          personal experiences and are not a guarantee of future outcomes.
-        </small>
       </section>
       <section className="pair pad" data-area="about">
         <Image

@@ -479,26 +479,174 @@ main:has(.yw) + footer a {
 footer a {
   overflow-wrap: anywhere;
 }
-.yw .featured-link{color:var(--hot)}
-.yw .sw-demo{height:100%;position:relative}
-.yw .sw-demo figcaption{position:absolute;bottom:14px;left:12px;background:#151411bd;color:white;padding:4px 8px;font-size:11px}
-.yw .service .actions,.yw.service .actions{flex-wrap:wrap;gap:16px}
-@media(max-width:1050px){.yw header nav{display:none}.yw header details{display:block}.yw header summary{cursor:pointer}.yw header details div{position:absolute;inset:100% 0 auto;background:#151411;padding:4% 6%;display:grid;gap:22px}}
+.yw .featured-link {
+  color: var(--hot);
+}
+.yw .sw-demo {
+  height: 100%;
+  position: relative;
+}
+.yw .sw-demo figcaption {
+  position: absolute;
+  bottom: 14px;
+  left: 12px;
+  background: #151411bd;
+  color: white;
+  padding: 4px 8px;
+  font-size: 11px;
+}
+.yw .service .actions,
+.yw.service .actions {
+  flex-wrap: wrap;
+  gap: 16px;
+}
+@media (max-width: 1050px) {
+  .yw header nav {
+    display: none;
+  }
+  .yw header details {
+    display: block;
+  }
+  .yw header summary {
+    cursor: pointer;
+  }
+  .yw header details div {
+    position: absolute;
+    inset: 100% 0 auto;
+    background: #151411;
+    padding: 4% 6%;
+    display: grid;
+    gap: 22px;
+  }
+}
 .care .intro figure.vertical-demo {
   width: min(100%, 390px, 38svh);
   margin: 0 auto;
 }
-.care .intro .vertical-demo .film { aspect-ratio: 9 / 16; }
-.care .vertical-demo video { object-fit: contain; }
+.care .intro .vertical-demo .film {
+  aspect-ratio: 9 / 16;
+}
+.care .vertical-demo video {
+  object-fit: contain;
+}
 .care .vertical-demo figcaption {
   position: static;
   padding: 9px 0;
   background: transparent;
   color: #d9d2c9;
 }
-.care .vertical-demo p { font-size: 14px; margin: 0 0 16px; }
-.care .vertical-demo a { color: var(--hot); text-decoration: underline; }
-.care .vertical-demo button { right: 5px; bottom: 5px; }
-@media(max-width:850px) {
-  .care .intro figure.vertical-demo { width: min(100%, 370px); }
+.care .vertical-demo p {
+  font-size: 14px;
+  margin: 0 0 16px;
+}
+.care .vertical-demo a {
+  color: var(--hot);
+  text-decoration: underline;
+}
+.care .vertical-demo button {
+  right: 5px;
+  bottom: 5px;
+}
+@media (max-width: 850px) {
+  .care .intro figure.vertical-demo {
+    width: min(100%, 370px);
+  }
+}
+.yw .clinician-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font: 14px/1.6 var(--font-inter);
+  letter-spacing: normal;
+  text-transform: none;
+  width: fit-content;
+}
+.yw .clinician-link img {
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+.yw .clinician-link strong {
+  display: inline;
+  font: 600 16px var(--font-inter);
+  margin: 0;
+}
+.yw .concerns,
+.yw.sw-guide {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 2fr 3fr;
+  gap: 5vw;
+  padding: 4vw 6%;
+}
+.yw .concerns h2,
+.yw.sw-guide h2 {
+  font-size: clamp(36px, 3.2vw, 58px);
+  margin-top: 0;
+}
+.yw .concern-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 20px;
+}
+.yw .concern-links a,
+.yw .sw-location {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 58px;
+  border-bottom: 1px solid #15141140;
+}
+.yw .concern-links span {
+  color: #913615;
+}
+.yw .visit-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.yw .visit-links a,
+.yw .fee-link {
+  color: var(--hot);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.yw .intro .calendar-note {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 14px 0;
+}
+.yw.sw-guide {
+  grid-template-columns: 1.4fr 1fr;
+}
+.yw.sw-guide a {
+  color: #893417;
+  line-height: 2;
+}
+.yw.sw-guide h3 {
+  margin-top: 0;
+}
+@media (max-width: 950px) {
+  .yw .concerns,
+  .yw.sw-guide {
+    grid-template-columns: 1fr;
+    padding-block: 36px;
+  }
+  .yw .concern-links {
+    grid-template-columns: repeat(2, 1fr);
+    font-size: 15px;
+  }
+  .yw .concern-links a {
+    min-height: 48px;
+  }
+  .yw .visit-links {
+    gap: 10px 14px;
+  }
+  .yw .hero .pill {
+    font-size: 14px;
+    padding: 14px 16px;
+  }
 }

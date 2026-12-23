@@ -109,8 +109,9 @@ export default function PainAndMovementPage() {
           film="movement_assessment"
           cta="Book a PT evaluation"
         >
-          Work one-on-one with Dr. Wu. Start with the movement that bothers you,
-          whether it’s climbing stairs, sitting at work or running.
+          Initial evaluation · $200. Work one-on-one with Dr. Wu. Start with the
+          movement that bothers you, whether it’s climbing stairs, sitting at
+          work or running.
         </Opening>
         <section className="pad light pair">
           <div>

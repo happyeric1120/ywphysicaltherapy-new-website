@@ -38,6 +38,8 @@ export default function ServicePageShell({
   showPainMovementLink = true,
 }: Props) {
   const path = usePathname().replace(/[/]$/, "");
+  const isInitialPT =
+    path.endsWith("-pain-nyc") || path === "/sports-injury-nyc";
   const clips: Record<string, string> = {
     "/back-pain-nyc": "back_pain",
     "/shoulder-pain-nyc": "shoulder_pain",
@@ -60,8 +62,21 @@ export default function ServicePageShell({
             <span className="tag">{phase ? phaseLabel[phase] : eyebrow}</span>
             <h1>{h1}</h1>
             <p>{lead}</p>
+            {isInitialPT && (
+              <p>
+                <strong>$200 initial PT evaluation</strong>
+                <br />
+                <a className="fee-link" href="/insurance-pricing/#insurance">
+                  Check insurance benefits →
+                </a>
+              </p>
+            )}
             <BookingButton
-              label="Book a consultation ↗"
+              label={
+                isInitialPT
+                  ? "Book a PT evaluation ↗"
+                  : "Book a consultation ↗"
+              }
               className="pill"
               href={bookingUrl}
             />
@@ -73,7 +88,11 @@ export default function ServicePageShell({
               </p>
             )}
           </div>
-          <figure className={film === "sports_badminton" ? "vertical-demo" : undefined}>
+          <figure
+            className={
+              film === "sports_badminton" ? "vertical-demo" : undefined
+            }
+          >
             <Film name={film} label={film.replaceAll("_", " ")} />
             <figcaption>AI-generated demonstration</figcaption>
           </figure>

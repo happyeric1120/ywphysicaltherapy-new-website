@@ -200,11 +200,31 @@ export default function RootLayout({
                 return;
               }
               const path = link.pathname.replace(/[/]$/, '');
-              const events = {'/shockwave-therapy-nyc':'service_select','/book':'booking_page_click','/insurance-pricing':'pricing_click','/human-system-reset':'service_select','/physical-therapy-near-penn-station':'service_select'};
-              const event = {'calendar.google.com':'book_assessment_click','calendar.app.google':'book_assessment_click','maps.app.goo.gl':'directions_click'}[link.hostname]
+              const local = link.origin === location.origin;
+              if (local && link.pathname === location.pathname && link.hash && link.hash !== '#shockwave-pricing-heading') return;
+              const shockwave = path.startsWith('/shockwave-');
+              const events = {
+                '/book':'booking_page_click',
+                '/insurance-pricing':'pricing_click',
+                '/human-system-reset':'service_select',
+                '/physical-therapy-near-penn-station':'service_select'
+              };
+              const event = {
+                'calendar.google.com':'book_assessment_click',
+                'calendar.app.google':'book_assessment_click',
+                'maps.app.goo.gl':'directions_click',
+                'docs.google.com':'insurance_form_click'
+              }[link.hostname]
                 || {'tel:':'phone_click','mailto:':'email_click'}[link.protocol]
-                || (link.origin === location.origin && events[path]);
-              if (event) gtag('event',event,{cta_location:area,service:location.pathname.startsWith('/shockwave-') ? 'shockwave' : undefined,event_label:link.origin === location.origin ? path : link.href.split('?')[0]});
+                || (local && (link.hash === '#shockwave-pricing-heading' ? 'pricing_click'
+                    : area === 'concerns' || shockwave ? 'service_select' : events[path]));
+              if (!event) return;
+              const service = local && event === 'service_select'
+                ? shockwave ? 'shockwave' : path === '/human-system-reset' ? 'wellness' : 'pt'
+                : location.pathname.startsWith('/shockwave-') ? 'shockwave' : undefined;
+              const destination = event === 'service_select' ? service
+                : local ? (link.hash === '#shockwave-pricing-heading' ? 'pricing' : path) : link.hostname || link.protocol;
+              gtag('event',event,{cta_location:area,service,event_label:destination});
             });
           `}
         </Script>

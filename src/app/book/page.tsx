@@ -11,14 +11,32 @@ export default function Book() {
         cta="Open booking calendar"
         media={
           <div className="info">
+            <h3>Need a different time?</h3>
+            <p>
+              Choose “Jump to the next bookable date” in the calendar or call{" "}
+              <a href="tel:3475715717">347-571-5717</a>.
+            </p>
+            <p>
+              <a href="/shockwave-therapy-nyc/">Shockwave visit details →</a>
+              <br />
+              <a href="/insurance-pricing/#insurance">
+                Check insurance benefits →
+              </a>
+            </p>
             <h3>Neural Regulation</h3>
             <p>For an HRV and recovery visit, use the dedicated schedule.</p>
             <a href={hrv}>Open HRV calendar ↗</a>
           </div>
         }
       >
-        Select your appointment in Google Calendar. For a new pain or injury,
-        start with a physical therapy evaluation.
+        PT and shockwave evaluations share one calendar. Look for “Physical
+        Therapy Session.” New visits start with an evaluation.
+        <br />
+        <br />
+        <strong>Initial PT evaluation · $200</strong>
+        <br />
+        Shockwave · $200 first visit for one area, $150 per area for follow-ups.
+        Shockwave is self-pay.
       </Opening>
       <section className="pad pair light">
         <div>

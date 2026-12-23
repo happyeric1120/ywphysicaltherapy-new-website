@@ -38,21 +38,27 @@ export default function Pricing() {
         cta="Book a visit"
         media={
           <div className="tools">
+            <a href="/shockwave-therapy-nyc/">Shockwave visit details →</a>
             <a href="#pt">Physical Therapy ↓</a>
             <a href="#recovery">Recovery & Wellness ↓</a>
             <a href="#insurance">Check insurance benefits ↓</a>
           </div>
         }
       >
-        A first PT evaluation is $200. Follow-up physical therapy is $150 for 60
-        minutes.
+        PT evaluation · $200. Follow-up PT · $150.
+        <br />
+        <br />
+        <strong>Shockwave · Self-pay</strong>
+        <br />
+        $200 first visit including evaluation and one area. Follow-ups are $150
+        per area.
       </Opening>
       <section className="pad light" id="pt">
         <h2>Physical Therapy</h2>
         <p>
-          <a href="/shockwave-therapy-nyc/">First shockwave visit</a> including evaluation, $200. Follow-up shockwave
-          care is $150 per treatment area. The $60 option excludes focused
-          shockwave.
+          <a href="/shockwave-therapy-nyc/">First shockwave visit</a> including
+          evaluation, $200. Follow-up shockwave care is $150 per treatment area.
+          The $60 option excludes focused shockwave.
         </p>
         {physicalTherapyPricing.map((r) => (
           <details key={r.service}>

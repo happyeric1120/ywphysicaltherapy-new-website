@@ -657,3 +657,9 @@ footer a {
 @media(max-width:850px){
   .care .intro figure.lens-demo {margin:0 0 24px;}
 }
+
+/* The poster survives a blocked playback request, decode failure or missing JS. */
+.yw .film video { opacity: 0; }
+.yw .film picture img { object-fit: cover; object-position: center; }
+.yw .vertical-demo .film picture img,
+.yw .lens-demo .film picture img { object-fit: contain; }

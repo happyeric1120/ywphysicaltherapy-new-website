@@ -43,10 +43,10 @@ export default function Reset() {
           ))}
         </div>
       </section>
-      <section className="pair pad">
-        <figure>
-          <Film name="redlight_bed" label="Red-light bed" />
-          <figcaption>AI-generated demonstration</figcaption>
+      <section id="neural-reset" className="pair pad" data-area="neural-reset">
+        <figure className="vertical-demo">
+          <Film name="neural_reset" label="Neural Reset session" />
+          <figcaption>Neural Reset · AI-generated demonstration</figcaption>
         </figure>
         <div>
           <span className="tag">02 / Recovery readiness</span>

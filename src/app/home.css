@@ -519,11 +519,11 @@ footer a {
     gap: 22px;
   }
 }
-.care .intro figure.vertical-demo {
+.care :is(.intro, #neural-reset) figure.vertical-demo {
   width: min(100%, 390px, 38svh);
   margin: 0 auto;
 }
-.care .intro .vertical-demo .film {
+.care :is(.intro, #neural-reset) .vertical-demo .film {
   aspect-ratio: 9 / 16;
 }
 .care .vertical-demo video {
@@ -548,7 +548,7 @@ footer a {
   bottom: 5px;
 }
 @media (max-width: 850px) {
-  .care .intro figure.vertical-demo {
+  .care :is(.intro, #neural-reset) figure.vertical-demo {
     width: min(100%, 370px);
   }
 }

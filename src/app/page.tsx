@@ -275,23 +275,6 @@ export default function HomePage() {
           </a>
         </div>
       </section>
-      <section className="pad" data-area="films">
-        <h2>Inside YW Physical Therapy</h2>
-        <div className="quad">
-          {[
-            ["knee_runner", "Running"],
-            ["neck_desk", "Desk work"],
-            ["exercise", "Strength"],
-            ["compression_redlight", "Recovery"],
-          ].map(([name, title]) => (
-            <div key={name}>
-              <Film name={name} label={title} />
-              <h3>{title}</h3>
-            </div>
-          ))}
-        </div>
-        <small>AI-generated demonstrations. No patients shown.</small>
-      </section>
       <section className="pair pad" id="about" data-area="about">
         <Image
           src="/clinic/dr-wu.webp"

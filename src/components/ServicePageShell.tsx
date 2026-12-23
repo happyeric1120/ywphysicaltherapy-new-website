@@ -42,7 +42,7 @@ export default function ServicePageShell({
     "/back-pain-nyc": "back_pain",
     "/shoulder-pain-nyc": "shoulder_pain",
     "/knee-pain-nyc": "knee_pain",
-    "/sports-injury-nyc": "running_recovered",
+    "/sports-injury-nyc": "sports_badminton",
     "/laser-therapy-nyc": "laser",
     "/focused-shockwave-vs-radial-shockwave": "shockwave_with_pt",
     "/desk-worker-pain-nyc": "neck_desk",
@@ -73,7 +73,7 @@ export default function ServicePageShell({
               </p>
             )}
           </div>
-          <figure>
+          <figure className={film === "sports_badminton" ? "vertical-demo" : undefined}>
             <Film name={film} label={film.replaceAll("_", " ")} />
             <figcaption>AI-generated demonstration</figcaption>
           </figure>

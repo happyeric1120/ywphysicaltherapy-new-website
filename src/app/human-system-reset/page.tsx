@@ -8,7 +8,13 @@ export default function Reset() {
         tag="Human System Reset™ · Midtown Manhattan"
         title="Recovery"
         accent="& Wellness."
-        film="compression_redlight"
+        media={
+          <figure className="vertical-demo">
+            <Film name="recovery_menu" label="Recovery Menu, clinic overview" />
+            <figcaption>AI-generated demonstrations · Clinic overview</figcaption>
+            <p>Shockwave and laser are offered through <a href="/physical-therapy-near-penn-station/">Physical Therapy</a> only.</p>
+          </figure>
+        }
         href="#method"
         cta="Compare sessions"
       >

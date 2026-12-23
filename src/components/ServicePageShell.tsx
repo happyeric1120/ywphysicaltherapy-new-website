@@ -41,6 +41,7 @@ export default function ServicePageShell({
   const isInitialPT =
     path.endsWith("-pain-nyc") || path === "/sports-injury-nyc";
   const clips: Record<string, string> = {
+    "/ai-movement-evaluation": "motionlens",
     "/back-pain-nyc": "back_pain",
     "/shoulder-pain-nyc": "shoulder_pain",
     "/knee-pain-nyc": "knee_pain",
@@ -90,11 +91,11 @@ export default function ServicePageShell({
           </div>
           <figure
             className={
-              film === "sports_badminton" ? "vertical-demo" : undefined
+              film === "sports_badminton" ? "vertical-demo" : film === "motionlens" ? "lens-demo" : undefined
             }
           >
             <Film name={film} label={film.replaceAll("_", " ")} />
-            <figcaption>AI-generated demonstration</figcaption>
+            <figcaption>{film === "motionlens" ? "MotionLens · 3D movement analysis by Dr. Wu" : "AI-generated demonstration"}</figcaption>
           </figure>
         </section>
       </div>

@@ -71,8 +71,7 @@ export default function AIMovementEvaluationPage() {
       <ServicePageShell
         eyebrow="Movement Analysis · Human System Reset™"
         h1="AI-Assisted Movement Assessment in NYC"
-        lead="AI-assisted movement assessment is a measurement tool used to make selected movement patterns easier to observe and compare. It does not diagnose a condition or replace a physical therapist’s examination."
-        phase="REVEAL"
+        lead="Dr. Wu developed MotionLens to visualize movement in 3D. See how a squat looks from side to side and track changes over time. Dr. Wu interprets the results alongside your physical exam."
         faqs={faqs}
         ctaHeading="Book an AI-Assisted Movement Assessment"
       >

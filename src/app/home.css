@@ -650,3 +650,10 @@ footer a {
     padding: 14px 16px;
   }
 }
+.care .intro .lens-demo .film { aspect-ratio: 16 / 9; }
+.care .intro .lens-demo video { object-fit: contain; }
+.care .intro .lens-demo figcaption {position: static; background: transparent; padding: 12px 0; color: #dedbd5;}
+.care .intro .lens-demo button {right: 6px; bottom: 6px;}
+@media(max-width:850px){
+  .care .intro figure.lens-demo {margin:0 0 24px;}
+}

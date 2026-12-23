@@ -105,11 +105,11 @@ export default function MovementAnalysisNYCPage() {
                     findings that guide the treatment plan.
                   </p>
                   <p>
-                    Learn what the{" "}
+                    See how Dr. Wu uses{" "}
                     <Link href="/ai-movement-evaluation" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                      AI-assisted movement assessment
+                      MotionLens for 3D movement analysis
                     </Link>{" "}
-                    measures and how its report can support this clinician-led process.
+                    and how the measurements inform your assessment.
                   </p>
                 </div>
               </div>

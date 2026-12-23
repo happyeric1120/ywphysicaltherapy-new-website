@@ -1,3 +1,4 @@
+import Film from "@/components/home/Film";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -154,58 +155,22 @@ export default function NeuralRegulationPage() {
         />
       ))}
 
-      <section className="grain gold-glow relative pt-32 pb-24 md:pt-44 md:pb-32 bg-brand-black overflow-hidden">
-        <div className="absolute inset-0 bg-brand-black" />
-        <div className="relative z-10 max-w-6xl mx-auto px-6 grid lg:grid-cols-[0.95fr_1.05fr] gap-12 lg:gap-16 items-center">
-          <div className="text-center lg:text-left">
-            <p className="type-label text-brand-gold mb-5">
-              RESTORE Phase · Human System Reset™
-            </p>
-            <h1 className="type-display-l text-brand-white mb-6">
-              Neural Regulation
-              <br className="hidden sm:block" />
-              & Recovery Assessment.
-            </h1>
-            <p className="type-body-l text-brand-muted max-w-2xl mx-auto lg:mx-0 mb-10">
-              A RESTORE-phase component of Human System Reset™ that combines HRV wellness
-              metrics, recovery screening, and non-invasive wellness tools to support a
-              recovery-focused experience.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <Link
-                href="/human-system-reset-assessment"
-                className="inline-block font-body font-medium text-sm tracking-wide px-8 py-4 bg-brand-gold text-brand-black hover:opacity-90 transition-opacity"
-                style={{ borderRadius: "2px" }}
-              >
-                Take the Recovery Screening →
-              </Link>
-              <BookButton label="Book Now" />
-              <Link
-                href="#profile"
-                className="inline-block font-body font-medium text-sm tracking-wide px-8 py-4 border border-brand-border text-brand-muted hover:border-brand-white hover:text-brand-white transition-all duration-200"
-                style={{ borderRadius: "2px" }}
-              >
-                View the Profile ↓
-              </Link>
-            </div>
+      <div className="yw care service" data-area="neural-reset">
+        <section className="pair intro">
+          <div>
+            <span className="tag">Recovery & Wellness · Human System Reset™</span>
+            <h1>Neural Regulation<br/><i>& Recovery Assessment</i></h1>
+            <p>Start with a heart rate variability (HRV) reading. After a guided recovery session, review your second reading with Dr. Wu.</p>
+            <p>60 minutes · $150 · Self-pay</p>
+            <a href={BOOKING_URL} className="pill">Check HRV availability ↗</a>
+            <p className="visit-links"><Link href="/human-system-reset-assessment/">Take the recovery screening →</Link><a href="#profile">View the profile ↓</a></p>
           </div>
-
-          <div
-            className="relative overflow-hidden border border-brand-border bg-white shadow-[0_24px_80px_rgba(0,0,0,0.16)]"
-            style={{ borderRadius: "2px" }}
-          >
-            <Image
-              src="/assets/Hrv-result-pic.PNG"
-              alt="HRV recovery assessment result showing recovery metrics"
-              width={1024}
-              height={1536}
-              priority
-              className="h-auto w-full"
-              sizes="(max-width: 1024px) 100vw, 560px"
-            />
-          </div>
-        </div>
-      </section>
+          <figure className="vertical-demo">
+            <Film name="neural_reset" label="Neural Reset session"/>
+            <figcaption>Neural Reset · AI-generated demonstration</figcaption>
+          </figure>
+        </section>
+      </div>
 
       <section className="py-16 bg-brand-surface border-y border-brand-border">
         <div className="max-w-5xl mx-auto px-6">
@@ -321,8 +286,8 @@ export default function NeuralRegulationPage() {
             style={{ borderRadius: "2px" }}
           >
             <Image
-              src="/assets/polar-H10-HRV.PNG"
-              alt="Polar H10 heart rate sensor used for HRV recovery assessment at YW Physical Therapy"
+              src="/assets/Hrv-result-pic.PNG"
+              alt="Example HRV recovery assessment report"
               width={1024}
               height={1536}
               className="h-auto w-full"

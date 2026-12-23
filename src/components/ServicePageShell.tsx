@@ -39,7 +39,9 @@ export default function ServicePageShell({
 }: Props) {
   const path = usePathname().replace(/[/]$/, "");
   const clips: Record<string, string> = {
-    "/knee-pain-nyc": "knee_runner",
+    "/back-pain-nyc": "back_pain",
+    "/shoulder-pain-nyc": "shoulder_pain",
+    "/knee-pain-nyc": "knee_pain",
     "/sports-injury-nyc": "running_recovered",
     "/laser-therapy-nyc": "laser",
     "/focused-shockwave-vs-radial-shockwave": "shockwave_with_pt",

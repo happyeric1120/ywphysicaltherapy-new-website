@@ -228,10 +228,6 @@
   font: 500 14px var(--font-inter);
   margin-top: 20px;
 }
-.yw [data-area="about"] img {
-  max-height: 520px;
-  object-fit: contain;
-}
 @media (max-width: 900px) {
   .yw nav {
     display: none;
@@ -663,3 +659,87 @@ footer a {
 .yw .film picture img { object-fit: cover; object-position: center; }
 .yw .vertical-demo .film picture img,
 .yw .lens-demo .film picture img { object-fit: contain; }
+
+.yw #about img {
+  max-height: 520px;
+  aspect-ratio: 1.05;
+  object-fit: cover;
+  object-position: 55% 100%;
+  max-width: 550px;
+  justify-self: center;
+}
+.yw .clinic-directions {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 12px;
+  font-size: 14px;
+}
+.yw .clinic-directions :is(img, iframe) {
+  min-width: 0;
+  height: clamp(244px, 25vw, 395px);
+  object-fit: cover;
+  object-position: left center;
+  aspect-ratio: auto;
+}
+.yw .clinic-directions span {
+  grid-column: 1 / -1;
+}
+.yw .studio-photos {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  grid-template-rows: repeat(2, clamp(210px, 21vw, 340px));
+  gap: 14px;
+  margin: 32px 0 20px;
+}
+.yw .studio-photos figure:first-child {
+  grid-row: span 2;
+  overflow: hidden;
+}
+.yw .studio-photos img {
+  height: 100%;
+  object-fit: cover;
+}
+.yw .studio-photos figure:first-child img {
+  width: 125%;
+  max-width: none;
+  margin-left: -25%;
+  object-position: right 45%;
+}
+.yw .studio-photos figcaption {
+  background: #151411df;
+  font-size: 14px;
+}
+.yw .session-heading {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.yw .session-heading img {
+  width: clamp(74px, 7vw, 110px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.yw .session-heading h3 { margin: 0; }
+@media (max-width: 650px) {
+  .yw .clinic-directions { grid-template-columns: 1fr; }
+  .yw .clinic-directions img { height: 75vw; object-position: center 25%; }
+  .yw .clinic-directions span { grid-row: 2; }
+  .yw .studio-photos {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 80vw 43vw;
+    gap: 8px;
+  }
+  .yw .studio-photos figure:first-child {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+  .yw .studio-photos figcaption {
+    font-size: 12px;
+    left: 6px;
+    bottom: 6px;
+  }
+}
+@media (min-width: 651px) and (max-width: 900px) {
+  .yw .clinic-directions :is(img, iframe) { height: 41vw; }
+}

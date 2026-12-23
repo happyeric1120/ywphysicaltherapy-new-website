@@ -1,6 +1,13 @@
+import Image from "next/image";
 import { Care, Opening, Close, hrv } from "@/components/Care";
 import { recoverySessions, recoveryWellnessPricing } from "@/data/visits";
 import Film from "@/components/home/Film";
+const sessionPhotos: Record<string, string> = {
+  "Recovery Reset": "percussion",
+  "Recovery Reset + Scraping": "soft-tissue",
+  "Recovery Reset Complete": "cupping",
+};
+
 export default function Reset() {
   return (
     <Care area="recovery">
@@ -33,7 +40,13 @@ export default function Reset() {
         <div>
           {recoverySessions.map((r) => (
             <article key={r.name}>
-              <h3>{r.name}</h3>
+              <div className="session-heading">
+                {sessionPhotos[r.name] && (
+                  <Image src={`/clinic/${sessionPhotos[r.name]}.webp`}
+                    alt="" width={112} height={112} />
+                )}
+                <h3>{r.name}</h3>
+              </div>
               <p>
                 {r.minutes} minutes · ${r.price}
                 <br />

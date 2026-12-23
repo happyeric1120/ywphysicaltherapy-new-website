@@ -1,3 +1,4 @@
+import ClinicDirections from "@/components/ClinicDirections";
 import { Care, Opening, hrv } from "@/components/Care";
 import { BOOKING_URL } from "@/components/BookingButton";
 export default function Book() {
@@ -62,7 +63,7 @@ export default function Book() {
           <a href="/insurance-pricing/">Pricing & insurance →</a>
         </div>
       </section>
-      <section className="pad pair">
+      <section className="pad pair" id="directions">
         <div>
           <span className="tag">03 / Two blocks from Penn Station</span>
           <h2>Find the clinic</h2>
@@ -76,11 +77,7 @@ export default function Book() {
           <a href="tel:3475715717">347-571-5717</a> ·{" "}
           <a href="mailto:info@ywphysicaltherapy.com">Email us</a>
         </div>
-        <iframe
-          title="Clinic map"
-          loading="lazy"
-          src="https://www.google.com/maps?q=YW%20Physical%20Therapy%2C%20224%20W%2035th%20St%20New%20York%2C%20NY%2010001&output=embed"
-        />
+        <ClinicDirections />
       </section>
     </Care>
   );

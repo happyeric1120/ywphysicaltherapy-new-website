@@ -1,3 +1,4 @@
+import ClinicDirections from "@/components/ClinicDirections";
 import ClinicianLink from "@/components/ClinicianLink";
 import { CareHeader } from "@/components/Care";
 import type { Metadata } from "next";
@@ -291,12 +292,12 @@ export default function HomePage() {
         </div>
         <small>AI-generated demonstrations. No patients shown.</small>
       </section>
-      <section className="pair pad" data-area="about">
+      <section className="pair pad" id="about" data-area="about">
         <Image
-          src="/assets/me.jpg"
-          width={600}
-          height={650}
-          alt="Dr. Yu-Kuang Wu"
+          src="/clinic/dr-wu.webp"
+          width={960}
+          height={1280}
+          alt="Dr. Yu-Kuang Wu in the Midtown treatment room"
         />
         <div>
           <span className="tag">Your physical therapist</span>
@@ -313,7 +314,7 @@ export default function HomePage() {
           <a href={bio}>Full bio →</a>
         </div>
       </section>
-      <section className="pair pad light" data-area="visit">
+      <section className="pair pad light" id="visit" data-area="visit">
         <div>
           <span className="tag">Two blocks from Penn Station</span>
           <h2>Visit Midtown</h2>
@@ -330,11 +331,7 @@ export default function HomePage() {
             </a>
           </p>
         </div>
-        <iframe
-          title="YW Physical Therapy map"
-          loading="lazy"
-          src="https://www.google.com/maps?q=YW%20Physical%20Therapy%2C%20224%20W%2035th%20St%20New%20York%2C%20NY%2010001&output=embed"
-        />
+        <ClinicDirections />
       </section>
     </div>
   );

@@ -99,6 +99,28 @@ export default function AboutDrEricWuPage() {
             </a>
           </div>
         </section>
+        <section className="pad studio" id="clinic">
+          <span className="tag">Midtown Manhattan</span>
+          <h2>Inside the clinic</h2>
+          <div className="studio-photos">
+            <figure>
+              <Image src="/clinic/room.webp" width={960} height={1280}
+                alt="Treatment table with a red light mat and overhead panel" />
+              <figcaption>Red light setup</figcaption>
+            </figure>
+            <figure>
+              <Image src="/clinic/soft-tissue.webp" width={640} height={480}
+                alt="Contoured instruments for soft tissue work" />
+              <figcaption>Soft tissue tools</figcaption>
+            </figure>
+            <figure>
+              <Image src="/clinic/strength.webp" width={640} height={853}
+                alt="Kettlebell, dumbbells and foam roller" />
+              <figcaption>Strength training</figcaption>
+            </figure>
+          </div>
+          <a href="/book/#directions">Find the clinic →</a>
+        </section>
         <Close />
       </Care>
     </>

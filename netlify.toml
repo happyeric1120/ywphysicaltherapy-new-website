@@ -5,6 +5,27 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# Direct former desk-work visits to the symptom selector.
+[[redirects]]
+  from   = "/desk-worker-pain-nyc"
+  to     = "/physical-therapy-near-penn-station/#conditions"
+  status = 301
+
+[[redirects]]
+  from   = "/desk-worker-pain-nyc/"
+  to     = "/physical-therapy-near-penn-station/#conditions"
+  status = 301
+
+[[redirects]]
+  from   = "/desk-worker-body-reset"
+  to     = "/physical-therapy-near-penn-station/#conditions"
+  status = 301
+
+[[redirects]]
+  from   = "/desk-worker-body-reset/"
+  to     = "/physical-therapy-near-penn-station/#conditions"
+  status = 301
+
 # Consolidate the duplicate clinician bio route on the canonical author URL.
 [[redirects]]
   from   = "/about"

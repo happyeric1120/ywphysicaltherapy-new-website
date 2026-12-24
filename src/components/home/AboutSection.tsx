@@ -78,8 +78,8 @@ export default function AboutSection() {
                   neck pain
                 </Link>
                 , and{" "}
-                <Link href="/desk-worker-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                  desk worker pain
+                <Link href="/shoulder-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
+                  shoulder pain
                 </Link>
                 .
               </p>

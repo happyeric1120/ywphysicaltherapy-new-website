@@ -48,8 +48,6 @@ export default function ServicePageShell({
     "/sports-injury-nyc": "sports_badminton",
     "/laser-therapy-nyc": "laser",
     "/focused-shockwave-vs-radial-shockwave": "shockwave_with_pt",
-    "/desk-worker-pain-nyc": "neck_desk",
-    "/desk-worker-body-reset": "neck_desk",
     "/neck-pain-nyc": "neck_desk",
     "/hip-pain-nyc": "hip_pain",
     "/compex-ems-nyc": "exercise",

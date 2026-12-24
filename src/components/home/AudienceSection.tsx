@@ -9,7 +9,7 @@ const audiences = [
     headline: "Neck. Back. Hips. From sitting all day.",
     copy: "You've adjusted your chair, bought a standing desk, done the stretches. The pain keeps coming back because the source was never addressed. I fix that — in sessions, not months.",
     cta: "This is for me →",
-    href: "/desk-worker-pain-nyc",
+    href: "/physical-therapy-near-penn-station/#conditions",
   },
   {
     label: "The Active Optimizer",

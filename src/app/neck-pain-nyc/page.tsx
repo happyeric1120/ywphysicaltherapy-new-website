@@ -81,11 +81,7 @@ export default function NeckPainNYCPage() {
             <p>
               But neck pain rarely resolves by fixing the neck alone. The thoracic spine and shoulder
               complex have to contribute — when they don&apos;t, the cervical spine compensates. I assess
-              the whole chain, not just the painful segment, especially for{" "}
-              <Link href="/desk-worker-body-reset" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                desk workers
-              </Link>
-              .
+              the whole chain, not just the painful segment, especially if your neck hurts after hours at a desk.
             </p>
           </div>
           <p className="type-body-m text-brand-muted mt-8 max-w-3xl">

@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "What types of pain is this for?",
-    a: "Common reasons include neck pain, low back pain, shoulder pain, knee pain, hip pain, posture-related tension, desk-worker pain, sports injuries, and recurring tightness that keeps returning after temporary relief.",
+    a: "Common reasons include neck pain, low back pain, shoulder pain, knee pain, hip pain, posture-related tension, sports injuries, and recurring tightness that keeps returning after temporary relief.",
   },
   {
     q: "Where is YW Physical Therapy located?",
@@ -111,13 +111,13 @@ export default function PainAndMovementPage() {
           movement that bothers you, whether it’s climbing stairs, sitting at
           work or running.
         </Opening>
-        <section className="pad light pair">
+        <section id="conditions" className="pad light pair">
           <div>
             <span className="tag">Pain & injury</span>
             <h2>What brings you in?</h2>
             <p>
-              Choose a starting point to see how we assess symptoms and plan a
-              visit.
+              Choose the area that bothers you most, whether you notice pain
+              at your desk, during a workout or on your commute.
             </p>
           </div>
           <div className="tools">

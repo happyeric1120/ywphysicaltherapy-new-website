@@ -170,11 +170,7 @@ export default function AIMovementEvaluationPage() {
                 <Link href="/physical-therapy-near-penn-station" className="text-brand-gold hover:text-brand-gold-light transition-colors">
                   movement analysis
                 </Link>
-                ,{" "}
-                <Link href="/desk-worker-body-reset" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                  desk worker recovery
-                </Link>
-                , or{" "}
+                {" "}or{" "}
                 <Link href="/neck-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
                   neck pain care
                 </Link>

@@ -82,11 +82,8 @@ export default function BackPainNYCPage() {
               The reason is that these interventions treat the sensation of pain without addressing
               the mechanical forces that created it. The back becomes the symptom site for a movement
               problem that originates elsewhere — often in the hips, thoracic spine, or lower extremities.
-              This is common in{" "}
-              <Link href="/desk-worker-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                desk worker
-              </Link>{" "}
-              pain patterns.
+              If your lower back hurts at work, tell Dr. Wu how long you can sit
+              before symptoms start and what happens when you stand up.
             </p>
           </div>
 

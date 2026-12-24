@@ -49,13 +49,8 @@ export default function HipPainNYCPage() {
               how your pelvis, spine, and leg coordinate under load.
             </p>
             <p>
-              Dr. Wu looks for the movement pattern behind the pain: where the hip loses motion,
-              where the glutes fail to stabilize, and whether your symptoms are being driven by your
-              back, training, or{" "}
-              <Link href="/desk-worker-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                desk worker pain
-              </Link>{" "}
-              patterns.
+              Dr. Wu checks how your hip moves and asks when symptoms show up,
+              such as after a long stretch at your desk or during a workout.
             </p>
           </div>
 

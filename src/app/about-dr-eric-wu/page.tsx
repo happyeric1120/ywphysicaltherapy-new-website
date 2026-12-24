@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { Care, Opening, Close } from "@/components/Care";
 import Image from "next/image";
 
+const researchBio =
+  "Dr. Wu is a former researcher at the Bronx VA Medical Center and Mount Sinai. He has served as an NIH-funded investigator.";
+
 export const metadata: Metadata = {
   title: "Dr. Yu-Kuang Wu, PT, PhD | Founder of YW Physical Therapy",
   description:
@@ -24,6 +27,7 @@ const personSchema = {
   name: "Dr. Yu-Kuang Wu, PT, PhD",
   alternateName: "Dr. Eric Wu",
   jobTitle: "Physical Therapist",
+  description: researchBio,
   url: "https://ywphysicaltherapy.com/about-dr-eric-wu",
   image: "https://ywphysicaltherapy.com/assets/me.jpg",
   sameAs: [
@@ -75,7 +79,7 @@ export default function AboutDrEricWuPage() {
           I’m Eric, founder of YW Physical Therapy in Midtown Manhattan. I work
           with you one-on-one from your first evaluation through discharge.
         </Opening>
-        <section className="pad light pair">
+        <section id="research" className="pad light pair">
           <div>
             <span className="tag">In practice since 2016</span>
             <h2>What do you want to get back to?</h2>
@@ -92,7 +96,8 @@ export default function AboutDrEricWuPage() {
             <h3>Research & clinical care</h3>
             <p>
               My doctoral work focused on neuroplasticity and mobility recovery.
-              I conduct research at Mount Sinai and the Bronx VA Medical Center.
+              I’m a former researcher at the Bronx VA Medical Center and Mount Sinai.
+              I’ve also served as an NIH-funded investigator.
             </p>
             <a href="https://orcid.org/0000-0002-6145-5696">
               Research profile ↗

@@ -290,9 +290,9 @@ export default function HomePage() {
             <i>PT, PhD</i>
           </h2>
           <p>
-            Dr. Wu studies neuroplasticity and mobility recovery and conducts
-            research at Mount Sinai and the Bronx VA. At YW, he works with you
-            from assessment through discharge.
+            Dr. Wu’s doctoral research focused on neuroplasticity and mobility
+            recovery. At YW, you work one-on-one with him from your first
+            assessment through discharge.
           </p>
           <a href={bio}>Full bio →</a>
         </div>

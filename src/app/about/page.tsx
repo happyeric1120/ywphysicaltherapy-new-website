@@ -8,8 +8,8 @@ import Link from "next/link";
 const credentials = [
   { label: "PT", desc: "Physical Therapist" },
   { label: "PhD", desc: "Neuroplasticity & Mobility Recovery" },
-  { label: "Mount Sinai", desc: "Researcher, Hospital for Special Surgery" },
-  { label: "Bronx VA", desc: "Clinical Researcher" },
+  { label: "Mount Sinai", desc: "Former Researcher" },
+  { label: "Bronx VA", desc: "Former Researcher" },
   { label: "Since 2016", desc: "Physical Therapy Practice" },
 ];
 
@@ -141,11 +141,8 @@ export default function AboutPage() {
               and mobility recovery, he brings the rigor of academic research to every clinical decision.
             </p>
             <p>
-              In addition to his private practice at YW Physical Therapy, Dr. Wu conducts research at
-              Mount Sinai Hospital and the Bronx VA Medical Center — applying the latest findings in
-              non-invasive technology, movement science, and neural recovery directly to patient care.
-              His research has focused on how the nervous system adapts after injury and how targeted
-              physical intervention can accelerate that adaptation.
+              Dr. Wu previously conducted research at the Bronx VA Medical Center
+              and Mount Sinai. He has also served as an NIH-funded investigator.
             </p>
             <p>
               He developed the Human System Reset™ method after years of observing a consistent pattern:
@@ -251,8 +248,7 @@ export default function AboutPage() {
             transition={{ delay: 0.14 }}
             className="type-body-l text-brand-muted mb-10 max-w-2xl"
           >
-            Dr. Wu&apos;s research at Mount Sinai and the Bronx VA directly informs the technology
-            and methods used in his clinical practice. The pipeline runs both directions.
+            Dr. Wu’s research interests include movement, pain and how the nervous system adapts after injury.
           </motion.p>
           <div className="grid md:grid-cols-3 gap-5">
             {research.map((r, i) => (

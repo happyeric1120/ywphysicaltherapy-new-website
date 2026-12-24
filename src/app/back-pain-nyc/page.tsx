@@ -136,7 +136,7 @@ export default function BackPainNYCPage() {
               {
                 phase: "RESTORE",
                 title: "Retrain Movement",
-                desc: "Neuromuscular re-education to activate inhibited stabilizers (often the deep multifidus and transverse abdominis), correct load transfer patterns, and restore pain-free movement.",
+                desc: "Practice using your trunk muscles during activities that matter to you, such as lifting groceries or getting up from a chair.",
                 link: null,
               },
               {

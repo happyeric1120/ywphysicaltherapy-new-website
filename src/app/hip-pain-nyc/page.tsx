@@ -101,7 +101,7 @@ export default function HipPainNYCPage() {
               {
                 phase: "RESTORE",
                 title: "Retrain Hip Control",
-                desc: "Targeted neuromuscular work restores glute activation, pelvic control, and pain-free hip motion during walking, stairs, squats, and running.",
+                desc: "Practice controlling your hip and pelvis during movements like walking, climbing stairs and squatting.",
               },
               {
                 phase: "REINFORCE",

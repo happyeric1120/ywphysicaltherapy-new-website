@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 
-const credentials = ["PT", "PhD", "Mount Sinai Research", "Bronx VA", "Since 2016"];
+const credentials = ["PT", "PhD", "Since 2016"];
 
 export default function AboutSection() {
   return (
@@ -57,11 +57,6 @@ export default function AboutSection() {
                 Midtown Manhattan. With a doctoral degree in physical therapy and a PhD focused on
                 neuroplasticity and mobility recovery, he brings academic precision to every
                 clinical decision.
-              </p>
-              <p>
-                In addition to his practice at YW Physical Therapy, Dr. Wu conducts research at
-                Mount Sinai Hospital and the Bronx VA — applying the latest findings in
-                non-invasive technology and movement science directly to patient care.
               </p>
               <p>
                 He developed the Human System Reset™ method after years of finding that standard

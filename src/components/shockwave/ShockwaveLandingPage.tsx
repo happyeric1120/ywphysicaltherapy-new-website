@@ -120,7 +120,7 @@ export default function ShockwaveLandingPage({
             </p>
             <div className="actions">
               <BookingButton label="Check availability ↗" className="pill" />
-              <a href="#shockwave-pricing-heading">What’s included? ↓</a>
+              <a href="#shockwave-pricing-heading">View pricing ↓</a>
             </div>
             <p className="calendar-note">
               Google Calendar lists this as physical therapy. Dr. Wu checks
@@ -296,10 +296,8 @@ export default function ShockwaveLandingPage({
               </h2>
             </div>
             <p className="max-w-2xl text-pretty text-lg leading-8 text-[#61666e]">
-              Focused shockwave care is self-pay. The treatment plan may include
-              several tools, but there is no separate add-on fee for the
-              supporting services listed below when they are clinically
-              appropriate.
+              Focused shockwave care is self-pay. Dr. Wu selects treatment options
+              based on your assessment and goals.
             </p>
           </div>
 
@@ -322,8 +320,8 @@ export default function ShockwaveLandingPage({
                 {[
                   "Focused shockwave",
                   "Radial shockwave when indicated",
-                  "Class IV laser post-shockwave care",
-                  "Rapid Release and guided exercise",
+                  "Rapid Release when indicated",
+                  "Guided exercise when indicated",
                 ].map((item) => (
                   <div
                     key={item}
@@ -434,10 +432,10 @@ export default function ShockwaveLandingPage({
               </details>
             ))}
           </div>
-          {page.steps.length < 6 && (
+          {!page.steps.some((step) => step.label === "Rebuild") && (
             <div className="mt-20 border-l-2 border-[#a6441d] bg-[#f6f2eb] p-7 sm:p-10">
               <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#a6441d]">
-                06 · Rebuild
+                {String(page.steps.length + 1).padStart(2, "0")} · Rebuild
               </p>
               <h3 className="mt-3 font-display text-3xl font-bold tracking-[-0.045em]">
                 What comes next?

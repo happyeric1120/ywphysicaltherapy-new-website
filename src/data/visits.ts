@@ -15,7 +15,7 @@ export const physicalTherapyPricing = [
     service: "Shockwave Care — One Treatment Area",
     price: "$150",
     tag: "Self-pay only",
-    desc: "Focused shockwave with radial shockwave when indicated, Class IV laser post-shockwave care, Rapid Release, and guided exercise included when clinically appropriate. The required first evaluation and treatment visit is $200.",
+    desc: "The first visit costs $200 for an evaluation and treatment of one area. Follow-up visits cost $150 per treatment area.",
   },
   {
     service: "Laser + Radial Shockwave — Standalone Session",

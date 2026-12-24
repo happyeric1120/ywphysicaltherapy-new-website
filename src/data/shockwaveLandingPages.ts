@@ -50,13 +50,8 @@ const sharedSteps = {
     label: "Target",
     title: "Direct energy with precision.",
   },
-  laser: {
-    number: "04",
-    label: "Recovery",
-    title: "Post-Shockwave Care.",
-  },
   softTissue: {
-    number: "05",
+    number: "04",
     label: "System",
     title: "Address related muscle regions.",
   },
@@ -68,11 +63,11 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
     path: "/shockwave-therapy-nyc",
     title: "Shockwave Therapy NYC | Focused & Radial Shockwave | YW Physical Therapy",
     metaDescription:
-      "Explore focused and radial shockwave therapy in Midtown Manhattan with an assessment-driven physical therapy approach and post-shockwave care.",
+      "Explore focused and radial shockwave therapy near Penn Station in Midtown Manhattan. See first visit pricing and check availability.",
     eyebrow: "Focused + Radial Shockwave · Midtown Manhattan",
     h1: "Shockwave Therapy in Midtown Manhattan",
     heroDescription:
-      "A comprehensive, assessment-driven approach that may combine radial shockwave, focused shockwave, post-shockwave care, and physical therapy for selected musculoskeletal presentations.",
+      "A comprehensive, assessment-driven approach that may combine radial shockwave, focused shockwave, and physical therapy for selected musculoskeletal presentations.",
     concernLabel: "General Shockwave Care",
     conditionHeading: "A treatment strategy—not a one-device session.",
     conditionIntro:
@@ -116,15 +111,6 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        ...sharedSteps.laser,
-        description: "Class IV laser may be applied after shockwave as an adjunct within the treatment session.",
-        visualNote: "Class IV laser · post-shockwave care",
-        image: {
-          src: "/assets/shockwave/neck-shoulder/laser.png",
-          alt: "Class IV laser used as post-shockwave care for a selected treatment region",
-        },
-      },
-      {
         ...sharedSteps.softTissue,
         description: "Percussive or vibration-based treatment may be used for surrounding muscle groups when clinically appropriate.",
         visualNote: "Rapid Release · related muscle region",
@@ -134,7 +120,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        number: "06",
+        number: "05",
         label: "Rebuild",
         title: "Reconnect movement and capacity.",
         description: "Selected exercise may connect the treatment session with movement control, progressive loading, and the functional goals that matter to the patient.",
@@ -155,7 +141,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
     eyebrow: "Tendon Pain · Focused + Radial Shockwave",
     h1: "Shockwave Therapy for Tendon Pain in NYC",
     heroDescription:
-      "A comprehensive approach for selected tendon problems combining regional radial shockwave, targeted focused shockwave, post-shockwave care, and rehabilitation.",
+      "A comprehensive approach for selected tendon problems combining regional radial shockwave, targeted focused shockwave, and rehabilitation.",
     concernLabel: "Tendon Pain",
     conditionHeading: "Look beyond one painful point.",
     conditionIntro:
@@ -199,15 +185,6 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        ...sharedSteps.laser,
-        description: "Class IV laser may be applied to the treatment region following shockwave as an adjunct within the session.",
-        visualNote: "Class IV laser · post-shockwave care",
-        image: {
-          src: "/assets/shockwave/tendon/laser.png",
-          alt: "Class IV laser used as post-shockwave care for the Achilles tendon region",
-        },
-      },
-      {
         ...sharedSteps.softTissue,
         description: "Rapid Release or another vibration-based technique may be used for related muscle regions when appropriate.",
         visualNote: "Rapid Release · related muscle group",
@@ -217,7 +194,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        number: "06",
+        number: "05",
         label: "Rebuild",
         title: "Reload the tendon with purpose.",
         description: "Selected exercise may be used to reconnect the treatment session with tendon loading, lower-limb control, and a gradual return to meaningful activity.",
@@ -282,15 +259,6 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        ...sharedSteps.laser,
-        description: "Class IV laser may be applied after shockwave as an adjunct within the session.",
-        visualNote: "Class IV laser · post-shockwave care",
-        image: {
-          src: "/assets/shockwave/plantar/laser.png",
-          alt: "Class IV laser used as post-shockwave care for the plantar heel region",
-        },
-      },
-      {
         ...sharedSteps.softTissue,
         description: "Rapid Release or another vibration-based technique may be used for related calf or lower-leg musculature.",
         visualNote: "Rapid Release · calf region",
@@ -300,7 +268,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        number: "06",
+        number: "05",
         label: "Rebuild",
         title: "Reload the foot with control.",
         description: "Selected exercise may reconnect the treatment session with foot control, progressive loading, and walking or activity demands.",
@@ -365,15 +333,6 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        ...sharedSteps.laser,
-        description: "Class IV laser may be applied to the selected treatment region after shockwave as an adjunct.",
-        visualNote: "Class IV laser · post-shockwave care",
-        image: {
-          src: "/assets/shockwave/low-back/laser.png",
-          alt: "Class IV laser used as post-shockwave care for the low back region",
-        },
-      },
-      {
         ...sharedSteps.softTissue,
         description: "Rapid Release may be used for related paraspinal, gluteal, hip, or thoracolumbar musculature when clinically appropriate.",
         visualNote: "Rapid Release · related muscle region",
@@ -383,7 +342,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        number: "06",
+        number: "05",
         label: "Rebuild",
         title: "Reconnect movement and control.",
         description: "Selected movement and exercise may be used to connect the treatment session with trunk control, hip movement, and the activities that matter to the patient.",
@@ -448,15 +407,6 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        ...sharedSteps.laser,
-        description: "Class IV laser may be applied to the selected shoulder region following shockwave as an adjunct.",
-        visualNote: "Class IV laser · post-shockwave care",
-        image: {
-          src: "/assets/shockwave/neck-shoulder/laser.png",
-          alt: "Class IV laser used as post-shockwave care for the posterior shoulder region",
-        },
-      },
-      {
         ...sharedSteps.softTissue,
         description: "Rapid Release or another technique may be used for related periscapular or posterior shoulder musculature.",
         visualNote: "Rapid Release · periscapular region",
@@ -466,7 +416,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
         },
       },
       {
-        number: "06",
+        number: "05",
         label: "Rebuild",
         title: "Reconnect shoulder movement and control.",
         description: "Selected exercise may be used to reconnect the treatment session with scapular control, shoulder movement, and progressive functional loading.",
@@ -495,11 +445,6 @@ export const shockwaveFaqs = [
     question: "Do you always use both radial and focused shockwave?",
     answer:
       "No. Treatment is individualized. The type of shockwave and treatment sequence depend on the assessment and clinical indication.",
-  },
-  {
-    question: "What is Post-Shockwave Care?",
-    answer:
-      "Post-Shockwave Care is YW Physical Therapy's term for adjunct treatment performed after shockwave. This may include Class IV laser and treatment of related muscular regions when appropriate. It does not imply that this combination is proven superior to shockwave alone.",
   },
   {
     question: "Is shockwave a replacement for exercise or physical therapy?",

@@ -82,8 +82,7 @@ export default function LaserTherapyNYCPage() {
               </p>
               <p>
                 Whether this combination is appropriate depends on the treatment area, your symptoms,
-                and the clinical assessment. Focused shockwave care is priced separately and may
-                include radial shockwave and post-shockwave laser when clinically appropriate.
+                and the clinical assessment. Focused shockwave care is priced separately.
               </p>
             </div>
             <div className="p-8 border border-brand-gold/25 bg-brand-black" style={{ borderRadius: "2px" }}>
@@ -116,23 +115,14 @@ export default function LaserTherapyNYCPage() {
       <section className="py-12 bg-brand-black">
         <div className="max-w-5xl mx-auto px-6">
           <p className="type-body-m text-brand-muted max-w-3xl">
-            Class IV laser is often paired with{" "}
-            <Link href="/shockwave-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-              shockwave therapy
+            See separate pricing for{" "}
+            <Link href="/shockwave-therapy-nyc/#shockwave-pricing-heading" className="text-brand-gold hover:text-brand-gold-light transition-colors">
+              focused shockwave therapy
             </Link>{" "}
-            as part of the{" "}
-            <Link href="/physical-therapy-near-penn-station" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-              Human System Reset™ method
-            </Link>
-            . Commonly used for{" "}
-            <Link href="/back-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-              back pain
-            </Link>{" "}
-            and{" "}
-            <Link href="/neck-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-              neck pain
-            </Link>{" "}
-            in NYC office workers.
+            or explore{" "}
+            <Link href="/physical-therapy-near-penn-station/" className="text-brand-gold hover:text-brand-gold-light transition-colors">
+              physical therapy near Penn Station
+            </Link>.
           </p>
         </div>
       </section>

@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 
-const credentials = ["PT", "PhD", "Mount Sinai Research", "Bronx VA", "Since 2016"];
+const credentials = ["PT", "PhD", "Since 2016"];
 
 export default function AboutSection() {
   return (
@@ -59,11 +59,6 @@ export default function AboutSection() {
                 clinical decision.
               </p>
               <p>
-                In addition to his practice at YW Physical Therapy, Dr. Wu conducts research at
-                Mount Sinai Hospital and the Bronx VA — applying the latest findings in
-                non-invasive technology and movement science directly to patient care.
-              </p>
-              <p>
                 He developed the Human System Reset™ method after years of finding that standard
                 PT protocols addressed symptoms without addressing systems. Every client receives
                 the same clinician from assessment to discharge — no handoffs, no aides.
@@ -78,8 +73,8 @@ export default function AboutSection() {
                   neck pain
                 </Link>
                 , and{" "}
-                <Link href="/desk-worker-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                  desk worker pain
+                <Link href="/shoulder-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
+                  shoulder pain
                 </Link>
                 .
               </p>

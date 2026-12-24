@@ -129,7 +129,7 @@ export default function KneePainNYCPage() {
                 },
                 {
                   title: "RELEASE: Reduce Tissue Irritability",
-                  desc: "When appropriate, manual therapy, TECAR, laser, or shockwave may help reduce barriers to loading and movement.",
+                  desc: "When appropriate, manual therapy, laser, or shockwave may help reduce barriers to loading and movement.",
                 },
                 {
                   title: "RESTORE: Rebuild Capacity",

@@ -34,7 +34,7 @@ export default function CompexEMSNYCPage() {
       eyebrow="Restore & Reinforce Phase · Human System Reset™"
       h1="Compex EMS Therapy in Manhattan, NYC"
       heroTagline="Your muscles can't rebuild what they can't activate."
-      lead="Medical-grade electrical muscle stimulation that recruits motor neurons directly — re-educating dormant muscles after injury, accelerating strength gains, and bridging the gap between tissue healing and functional recovery."
+      lead="Dr. Wu may use electrical muscle stimulation alongside exercise to help you practice activating specific muscles during rehabilitation."
       faqs={faqs}
       ctaHeading="Add Compex EMS to Your Recovery Plan"
     >

@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "The Human System Reset™ Method | YW Physical Therapy NYC",
+  title: "Recovery & Wellness | Human System Reset™ | YW Physical Therapy NYC",
   description:
-    "A proprietary four-phase protocol — REVEAL, RELEASE, RESTORE, REINFORCE — that systematically identifies, treats, and rebuilds chronic pain patterns. Midtown Manhattan.",
+    "Compare Recovery Reset and Neural Regulation visits near Penn Station in Midtown Manhattan. Explore session lengths, pricing and HRV screening.",
   alternates: { canonical: "https://ywphysicaltherapy.com/human-system-reset" },
   openGraph: {
-    title: "The Human System Reset™ Method | YW Physical Therapy",
+    title: "Recovery & Wellness | Human System Reset™ | YW Physical Therapy",
     description:
-      "Systematic, root-cause physical therapy in Midtown Manhattan. The 4R method built to last.",
+      "Recovery Reset and HRV-guided wellness sessions in Midtown Manhattan.",
     url: "https://ywphysicaltherapy.com/human-system-reset",
     siteName: "YW Physical Therapy",
     locale: "en_US",

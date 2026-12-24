@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "Can shockwave or laser be used for shoulder pain?",
-    a: "When appropriate, shockwave, TECAR, or Class IV laser may be used as tools inside the Human System Reset™ process. The choice depends on assessment findings, tissue irritability, and your goals.",
+    a: "When appropriate, shockwave, or Class IV laser may be used as tools inside the Human System Reset™ process. The choice depends on assessment findings, tissue irritability, and your goals.",
   },
 ];
 
@@ -129,7 +129,7 @@ export default function ShoulderPainNYCPage() {
                 },
                 {
                   title: "RELEASE: Reduce Irritability",
-                  desc: "Manual therapy, TECAR, laser, or shockwave may be used when tissue irritability or restriction is limiting movement.",
+                  desc: "Manual therapy, laser, or shockwave may be used when tissue irritability or restriction is limiting movement.",
                 },
                 {
                   title: "RESTORE: Rebuild Control",

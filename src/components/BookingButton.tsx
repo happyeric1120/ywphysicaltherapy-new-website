@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const BOOKING_URL =
+export const BOOKING_URL =
   "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1xZH1VXDVjTyJGYTH-ygHvf3JFgbZ7DLUxk3epoqNZwxFwLcQqb4Fti-C2z8kkThjHPylSlBno";
 
 interface BookingButtonProps {

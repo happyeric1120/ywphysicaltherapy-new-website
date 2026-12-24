@@ -49,13 +49,8 @@ export default function HipPainNYCPage() {
               how your pelvis, spine, and leg coordinate under load.
             </p>
             <p>
-              Dr. Wu looks for the movement pattern behind the pain: where the hip loses motion,
-              where the glutes fail to stabilize, and whether your symptoms are being driven by your
-              back, training, or{" "}
-              <Link href="/desk-worker-pain-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                desk worker pain
-              </Link>{" "}
-              patterns.
+              Dr. Wu checks how your hip moves and asks when symptoms show up,
+              such as after a long stretch at your desk or during a workout.
             </p>
           </div>
 
@@ -101,12 +96,12 @@ export default function HipPainNYCPage() {
               {
                 phase: "RELEASE",
                 title: "Remove the Barriers",
-                desc: "Manual therapy, TECAR, and focused shockwave are used when soft tissue, tendon, or joint irritation is limiting normal hip mechanics.",
+                desc: "Manual therapy, and focused shockwave are used when soft tissue, tendon, or joint irritation is limiting normal hip mechanics.",
               },
               {
                 phase: "RESTORE",
                 title: "Retrain Hip Control",
-                desc: "Targeted neuromuscular work restores glute activation, pelvic control, and pain-free hip motion during walking, stairs, squats, and running.",
+                desc: "Practice controlling your hip and pelvis during movements like walking, climbing stairs and squatting.",
               },
               {
                 phase: "REINFORCE",

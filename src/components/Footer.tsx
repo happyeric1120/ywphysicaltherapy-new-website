@@ -16,6 +16,8 @@ const painInjuryLinks = [
   { label: "Physical Therapy", href: "/physical-therapy-near-penn-station" },
   { label: "Shockwave Therapy", href: "/shockwave-therapy-nyc" },
   { label: "AI Movement Assessment", href: "/ai-movement-evaluation" },
+  { label: "Compex EMS", href: "/compex-ems-nyc" },
+  { label: "Class IV Laser", href: "/laser-therapy-nyc" },
   { label: "Back Pain PT", href: "/back-pain-nyc" },
   { label: "Neck Pain PT", href: "/neck-pain-nyc" },
   { label: "Shoulder Pain PT", href: "/shoulder-pain-nyc" },
@@ -27,10 +29,6 @@ const recoveryWellnessLinks = [
   { label: "Human System Reset™", href: "/human-system-reset" },
   { label: "Neural Regulation", href: "/neural-regulation" },
   { label: "Recovery Screening", href: "/human-system-reset-assessment" },
-  { label: "Desk Worker Body Reset", href: "/desk-worker-body-reset" },
-  { label: "TECAR Therapy", href: "/tecar-therapy-nyc" },
-  { label: "Class IV Laser", href: "/laser-therapy-nyc" },
-  { label: "Compex EMS", href: "/compex-ems-nyc" },
 ];
 
 const infoLinks = [

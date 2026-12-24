@@ -81,19 +81,11 @@ export default function NeckPainNYCPage() {
             <p>
               But neck pain rarely resolves by fixing the neck alone. The thoracic spine and shoulder
               complex have to contribute — when they don&apos;t, the cervical spine compensates. I assess
-              the whole chain, not just the painful segment, especially for{" "}
-              <Link href="/desk-worker-body-reset" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                desk workers
-              </Link>
-              .
+              the whole chain, not just the painful segment, especially if your neck hurts after hours at a desk.
             </p>
           </div>
           <p className="type-body-m text-brand-muted mt-8 max-w-3xl">
             Care may include{" "}
-            <Link href="/tecar-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-              TECAR for deep tissue
-            </Link>
-            ,{" "}
             <Link href="/shockwave-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
               shockwave for muscle trigger points
             </Link>
@@ -144,8 +136,8 @@ export default function NeckPainNYCPage() {
                 desc: "Joint mobilization restores cervical and thoracic range of motion — reducing the compressive forces that create nerve irritation and muscle guarding.",
               },
               {
-                title: "TECAR + Laser for Deep Tissue",
-                desc: "Deep thermal therapy reduces disc-adjacent inflammation and improves circulation to the cervical segments. Class IV laser addresses neural inflammation contributing to radiculopathy.",
+                title: "Class IV Laser",
+                desc: "Hands-on care or Class IV laser may be selected for pain relief after assessment.",
               },
               {
                 title: "Postural Retraining",

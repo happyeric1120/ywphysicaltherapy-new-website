@@ -9,7 +9,6 @@ const conditions = [
   { label: "Shoulder Pain", href: "/shoulder-pain-nyc" },
   { label: "Knee Pain", href: "/knee-pain-nyc" },
   { label: "Sports Injuries", href: "/sports-injury-nyc" },
-  { label: "Desk Worker Pain", href: "/desk-worker-pain-nyc" },
 ];
 
 export default function ConditionsSection() {

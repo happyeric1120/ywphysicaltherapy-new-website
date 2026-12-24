@@ -27,7 +27,7 @@ const services = [
     desc: "A targeted tension release session tailored to your movement profile. Using advanced wellness technologies, this experience helps release built-up tension, restore a sense of ease, and leave you feeling lighter and more balanced.",
     includes: [
       "Targeted tension release techniques",
-      "Advanced technology application (shockwave, laser, or TECAR)",
+      "Advanced technology application (shockwave, or laser)",
       "Guided relaxation and movement reset",
       "Post-session movement guidance",
     ],

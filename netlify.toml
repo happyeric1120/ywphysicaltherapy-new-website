@@ -5,6 +5,27 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# Direct former desk-work visits to the symptom selector.
+[[redirects]]
+  from   = "/desk-worker-pain-nyc"
+  to     = "/physical-therapy-near-penn-station/#conditions"
+  status = 301
+
+[[redirects]]
+  from   = "/desk-worker-pain-nyc/"
+  to     = "/physical-therapy-near-penn-station/#conditions"
+  status = 301
+
+[[redirects]]
+  from   = "/desk-worker-body-reset"
+  to     = "/physical-therapy-near-penn-station/#conditions"
+  status = 301
+
+[[redirects]]
+  from   = "/desk-worker-body-reset/"
+  to     = "/physical-therapy-near-penn-station/#conditions"
+  status = 301
+
 # Consolidate the duplicate clinician bio route on the canonical author URL.
 [[redirects]]
   from   = "/about"
@@ -29,12 +50,12 @@
 
 [[redirects]]
   from   = "/tecar/"
-  to     = "/tecar-therapy-nyc/"
+  to     = "/physical-therapy-near-penn-station/"
   status = 301
 
 [[redirects]]
   from   = "/tecar"
-  to     = "/tecar-therapy-nyc/"
+  to     = "/physical-therapy-near-penn-station/"
   status = 301
 
 [[redirects]]
@@ -167,6 +188,16 @@
   to     = "/blog/"
   status = 301
 
+[[redirects]]
+  from = "/tecar-therapy-nyc/"
+  to = "/physical-therapy-near-penn-station/"
+  status = 301
+
+[[redirects]]
+  from = "/tecar-therapy-nyc"
+  to = "/physical-therapy-near-penn-station/"
+  status = 301
+
 # ── 404 fallback ───────────────────────────────────────
 # Static export with trailingSlash:true generates /page/index.html
 # No SPA fallback needed — each route has its own file
@@ -187,6 +218,14 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Only this empty analytics document may be framed by this site.
+# CSP frame-ancestors takes precedence over the legacy DENY fallback.
+[[headers]]
+  for = "/measurement/*"
+  [headers.values]
+    Content-Security-Policy = "frame-ancestors 'self'; default-src 'none'; script-src https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; img-src https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com"
+    X-Robots-Tag = "noindex, nofollow"
 
 # Security headers on all pages
 [[headers]]

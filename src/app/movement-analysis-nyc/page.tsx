@@ -105,11 +105,11 @@ export default function MovementAnalysisNYCPage() {
                     findings that guide the treatment plan.
                   </p>
                   <p>
-                    Learn what the{" "}
+                    See how Dr. Wu uses{" "}
                     <Link href="/ai-movement-evaluation" className="text-brand-gold hover:text-brand-gold-light transition-colors">
-                      AI-assisted movement assessment
+                      MotionLens for 3D movement analysis
                     </Link>{" "}
-                    measures and how its report can support this clinician-led process.
+                    and how the measurements inform your assessment.
                   </p>
                 </div>
               </div>
@@ -175,7 +175,7 @@ export default function MovementAnalysisNYCPage() {
                 <Link href="/shockwave-therapy-nyc" className="text-brand-gold hover:text-brand-gold-light transition-colors">
                   shockwave therapy
                 </Link>
-                , TECAR, corrective exercise, or a desk worker strategy designed around your actual
+                , corrective exercise, or a desk worker strategy designed around your actual
                 movement pattern.
               </p>
             </div>
@@ -185,9 +185,6 @@ export default function MovementAnalysisNYCPage() {
               </Link>
               <Link href="/back-pain-nyc" className="type-body-m text-brand-gold hover:text-brand-gold-light transition-colors">
                 Movement analysis for back pain →
-              </Link>
-              <Link href="/desk-worker-body-reset" className="type-body-m text-brand-gold hover:text-brand-gold-light transition-colors">
-                Desk Worker Body Reset™ →
               </Link>
             </div>
           </div>

@@ -91,11 +91,11 @@ export default function SportsInjuryNYCPage() {
             {[
               {
                 title: "Injury-Specific Load Management",
-                desc: "I calculate tissue stress tolerance and design a loading progression that heals the injury without deconditioning the athlete. No arbitrary rest timelines.",
+                desc: "We check how much activity you can tolerate and adjust your training as you work toward returning to sport.",
               },
               {
-                title: "Advanced Tissue Healing",
-                desc: "Focused shockwave for tendon regeneration, TECAR for muscle healing, Class IV laser for neural pain and inflammation — deployed strategically, not randomly.",
+                title: "Targeted Pain Management",
+                desc: "Hands-on care or Class IV laser may be selected for pain relief after assessment.",
               },
               {
                 title: "Sport-Specific Movement Retraining",

@@ -105,6 +105,13 @@ function add(collection, route, message) {
 }
 
 for (const page of pages) {
+  // This empty iframe has no public content. Still enforce sitemap exclusion below.
+  if (page.route === "/measurement/") {
+    if (!page.noindex || page.links.length || page.h1Count) {
+      add(errors, page.route, "analytics document must stay non-indexable and empty");
+    }
+    continue;
+  }
   if (!page.title) add(errors, page.route, "missing title");
   if (!page.description) add(errors, page.route, "missing meta description");
   if (!page.canonical) add(errors, page.route, "missing canonical URL");
@@ -168,7 +175,7 @@ if (!fs.existsSync(robotsPath)) {
   errors.push("robots.txt does not declare the canonical sitemap URL");
 }
 
-console.log(`SEO validation checked ${pages.length} public routes.`);
+console.log(`SEO validation checked ${pages.length} routes including the analytics document.`);
 console.log(`Errors: ${errors.length}; warnings: ${warnings.length}.`);
 for (const error of errors) console.error(`ERROR ${error}`);
 for (const warning of warnings) console.warn(`WARN  ${warning}`);

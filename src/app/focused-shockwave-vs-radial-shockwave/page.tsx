@@ -143,7 +143,7 @@ export default function FocusedVsRadialShockwavePage() {
                 <ul className="space-y-2 font-body font-light text-brand-muted text-sm">
                   <li>Energy disperses outward from the applicator.</li>
                   <li>Often useful for broader soft tissue and superficial tendon areas.</li>
-                  <li>Can pair well with laser, TECAR, and movement retraining.</li>
+                  <li>May be combined with movement retraining.</li>
                 </ul>
               </div>
             </div>

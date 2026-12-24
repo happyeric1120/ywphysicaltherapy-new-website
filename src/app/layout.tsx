@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import Script from "next/script";
+import ClinicAnalytics from "@/components/ClinicAnalytics";
 import "./globals.css";
 import SiteChrome from "@/components/SiteChrome";
 import { entityIds, siteFacts } from "@/data/siteFacts";
 
-const GA_ID = "G-3YEWLJK86Q";
 const SITE_URL = siteFacts.url;
 const GOOGLE_BUSINESS_URL = "https://maps.app.goo.gl/o1A2ubZQXV9teScC6";
 
@@ -128,7 +127,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Physical Therapy in Midtown Manhattan Near Penn Station | YW Physical Therapy",
   description:
-    "One-on-one physical therapy in Midtown Manhattan using the Human System Reset™ method. Shockwave, TECAR, Class IV Laser, and AI-guided assessment near Penn Station.",
+    "One-on-one physical therapy in Midtown Manhattan using the Human System Reset™ method. Shockwave, Class IV Laser, and AI-guided assessment near Penn Station.",
   alternates: {
     canonical: "https://ywphysicaltherapy.com",
   },
@@ -170,51 +169,9 @@ export default function RootLayout({
             __html: JSON.stringify(siteIdentitySchema),
           }}
         />
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-          strategy="afterInteractive"
-        />
-        <Script id="ga-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${GA_ID}');
-          `}
-        </Script>
-        <Script id="ga-click-events" strategy="afterInteractive">
-          {`
-            document.addEventListener('click', function(e) {
-              const link = e.target.closest('a');
-              if (!link || typeof gtag !== 'function') return;
-
-              const href = link.href || '';
-
-              if (href.includes('calendar.google.com') || href.includes('calendar.app.google')) {
-                gtag('event', 'book_assessment_click', {
-                  event_category: 'booking',
-                  event_label: href
-                });
-              }
-
-              if (href.startsWith('tel:')) {
-                gtag('event', 'phone_click', {
-                  event_category: 'contact',
-                  event_label: href
-                });
-              }
-
-              if (href.startsWith('mailto:')) {
-                gtag('event', 'email_click', {
-                  event_category: 'contact',
-                  event_label: href
-                });
-              }
-            });
-          `}
-        </Script>
       </head>
       <body className="min-h-full flex flex-col bg-brand-black text-brand-white" suppressHydrationWarning>
+        <ClinicAnalytics />
         <SiteChrome>{children}</SiteChrome>
       </body>
     </html>

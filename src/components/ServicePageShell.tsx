@@ -51,7 +51,7 @@ export default function ServicePageShell({
     "/desk-worker-pain-nyc": "neck_desk",
     "/desk-worker-body-reset": "neck_desk",
     "/neck-pain-nyc": "neck_desk",
-    "/hip-pain-nyc": "exercise",
+    "/hip-pain-nyc": "hip_pain",
     "/compex-ems-nyc": "exercise",
   };
   const film = clips[path] || "movement_assessment";
@@ -91,7 +91,9 @@ export default function ServicePageShell({
           </div>
           <figure
             className={
-              film === "sports_badminton" ? "vertical-demo" : film === "motionlens" ? "lens-demo" : undefined
+              film === "sports_badminton" || film === "hip_pain"
+                ? "vertical-demo"
+                : film === "motionlens" ? "lens-demo" : undefined
             }
           >
             <Film name={film} label={film.replaceAll("_", " ")} />

@@ -186,9 +186,6 @@ export default function MovementAnalysisNYCPage() {
               <Link href="/back-pain-nyc" className="type-body-m text-brand-gold hover:text-brand-gold-light transition-colors">
                 Movement analysis for back pain →
               </Link>
-              <Link href="/desk-worker-body-reset" className="type-body-m text-brand-gold hover:text-brand-gold-light transition-colors">
-                Desk Worker Body Reset™ →
-              </Link>
             </div>
           </div>
         </section>

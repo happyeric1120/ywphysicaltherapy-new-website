@@ -37,8 +37,6 @@ const conditions = [
   { label: "Knee Pain", href: "/knee-pain-nyc" },
   { label: "Hip Pain", href: "/hip-pain-nyc" },
   { label: "Sports Injuries", href: "/sports-injury-nyc" },
-  { label: "Desk Worker Pain", href: "/desk-worker-pain-nyc" },
-  { label: "Desk Worker Body Reset", href: "/desk-worker-body-reset" },
 ];
 
 const faqs = [

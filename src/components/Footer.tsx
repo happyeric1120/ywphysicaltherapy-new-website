@@ -29,7 +29,6 @@ const recoveryWellnessLinks = [
   { label: "Human System Reset™", href: "/human-system-reset" },
   { label: "Neural Regulation", href: "/neural-regulation" },
   { label: "Recovery Screening", href: "/human-system-reset-assessment" },
-  { label: "Desk Worker Body Reset", href: "/desk-worker-body-reset" },
 ];
 
 const infoLinks = [

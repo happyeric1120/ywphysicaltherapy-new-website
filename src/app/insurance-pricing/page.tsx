@@ -18,8 +18,8 @@ const faqs = [
     a: "Yes — physical therapy is an approved HSA/FSA expense. Both self-pay sessions and insurance copays are eligible.",
   },
   {
-    q: "Are the advanced technologies (shockwave, laser) covered?",
-    a: "Shockwave is a self-pay service. If your plan includes applicable physical therapy benefits, evaluations and other eligible PT services may be covered or reimbursable after your deductible is met. Coverage depends on your individual plan.",
+    q: "Does insurance cover shockwave or laser?",
+    a: "Shockwave and standalone laser visits are self-pay. If your plan includes applicable physical therapy benefits, evaluations and other eligible PT services may be covered or reimbursable after your deductible is met. Coverage depends on your individual plan.",
   },
   {
     q: "What if I have Aetna, Anthem, UnitedHealthcare, or Oscar?",
@@ -45,22 +45,23 @@ export default function Pricing() {
           </div>
         }
       >
-        PT evaluation · $200. Follow-up PT · $150.
+        <strong>Self-pay physical therapy</strong>
         <br />
+        First visit · $200. Follow-up · $150.
+        <br /><br />
+        <strong>Focused shockwave</strong>
         <br />
-        <strong>Shockwave · Self-pay</strong>
+        Treatment alone · $150 per area.
         <br />
-        Focused shockwave only · $150 per area.
-        <br />
-        Initial evaluation + shockwave for one area · $200 total.
+        Initial evaluation + treatment for one area · $200 total.
+        <br /><br />
+        Using insurance for PT? Shockwave is a separate self-pay charge.
       </Opening>
       <section className="pad light" id="pt">
         <h2>Physical Therapy</h2>
         <p>
-          If you use insurance for PT,{" "}
-          <a href="/shockwave-therapy-nyc/">focused shockwave</a> is a
-          separate self-pay charge. The $60 laser and radial shockwave
-          session does not include focused shockwave.
+          PT visits last 50 minutes. The $60 option below is for Class IV
+          laser or radial shockwave. Focused shockwave has its own rate.
         </p>
         {physicalTherapyPricing.map((r) => (
           <details key={r.service}>

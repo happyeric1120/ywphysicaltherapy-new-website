@@ -3,13 +3,13 @@ export const physicalTherapyPricing = [
     service: "PT Evaluation",
     price: "$200",
     tag: "Insurance-eligible",
-    desc: "Full-body movement screening + AI scan + personalized treatment roadmap. First step in the Human System Reset™ protocol.",
+    desc: "Dr. Wu checks your movement and strength, reviews your goals and works out a treatment plan with you.",
   },
   {
-    service: "Follow-Up PT Session (60 min)",
+    service: "Follow-Up PT Session (50 min)",
     price: "$150",
     tag: "Insurance-eligible",
-    desc: "Manual therapy, mobility training, neuromuscular retraining, and technology application. Always one-on-one with Dr. Wu.",
+    desc: "You and Dr. Wu check what has changed and adjust your exercises and hands-on care together.",
   },
   {
     service: "Focused Shockwave Only — One Area",
@@ -18,10 +18,10 @@ export const physicalTherapyPricing = [
     desc: "Focused shockwave alone costs $150 per treatment area. An initial evaluation with shockwave for one area costs $200 total.",
   },
   {
-    service: "Laser + Radial Shockwave — Standalone Session",
+    service: "Class IV Laser or Radial Shockwave",
     price: "$60",
     tag: "Self-pay only",
-    desc: "A 30-minute combination session with Class IV laser and radial shockwave. This option does not include focused shockwave and is separate from the $150 focused shockwave care service.",
+    desc: "Dr. Wu recommends Class IV laser or radial shockwave based on your needs for this 30-minute visit. Focused shockwave is a separate service at $150 per area.",
   },
   {
     service: "AI Movement Assessment Only",

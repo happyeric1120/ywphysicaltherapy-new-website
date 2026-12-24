@@ -114,17 +114,19 @@ export default function ShockwaveLandingPage({
             <h1>{page.h1}</h1>
             <ClinicianLink />
             <p>
-              <strong>Focused shockwave only · $150</strong> per area
+              <strong>Focused shockwave · $150 per area</strong>
               <br />
-              Evaluation + one area · $200 self-pay
+              With initial evaluation · $200 for one area
+              <br />
+              Shockwave is self-pay, even if you use insurance for PT.
             </p>
             <div className="actions">
               <BookingButton label="Check availability ↗" className="pill" />
               <a href="#shockwave-pricing-heading">View pricing ↓</a>
             </div>
             <p className="calendar-note">
-              Google Calendar lists this as physical therapy. Dr. Wu checks
-              whether shockwave is right for you before treatment.
+              Choose “60-Minute Physical Therapy Session” in Google Calendar.
+              Your visit lasts 50 minutes, with 10 minutes reserved between visits.
             </p>
             <div className="visit-links">
               <a href="#shockwave-reviews-heading">★ Google reviews</a>
@@ -155,10 +157,13 @@ export default function ShockwaveLandingPage({
         <div>
           <h2>Your first visit</h2>
           <p>
-            Start with a one-on-one evaluation. Discuss your symptoms, how you
-            move and whether focused or radial shockwave fits your goals.
+            Shockwave uses sound waves to treat a painful area. Dr. Wu
+            checks how you move before recommending treatment.
           </p>
-          <a href="#approach">See the assessment and treatment steps ↓</a>
+          <p>
+            {page.candidateCopy}
+          </p>
+          <a href="#approach">See your treatment options ↓</a>
           <br />
           <Link href="/focused-shockwave-vs-radial-shockwave/">
             Compare focused and radial shockwave →
@@ -245,40 +250,6 @@ export default function ShockwaveLandingPage({
       </section>
 
       <section
-        id="questions"
-        className="border-b border-black/10 bg-white py-10 sm:py-16"
-      >
-        <div className="mx-auto max-w-4xl px-6">
-          <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#a6441d]">
-              Questions
-            </p>
-            <h2 className="mt-5 font-display text-[clamp(2.7rem,5vw,5rem)] font-bold leading-[0.95] tracking-[-0.06em]">
-              Shockwave FAQ
-            </h2>
-          </div>
-          <div className="mt-10 divide-y divide-black/10 border-y border-black/10">
-            {shockwaveFaqs.map((faq) => (
-              <details key={faq.question} className="group py-1">
-                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-5 py-4 font-display text-lg font-bold tracking-[-0.025em] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a6441d]">
-                  {faq.question}
-                  <span
-                    className="text-2xl font-light text-[#a6441d] transition-transform group-open:rotate-45"
-                    aria-hidden="true"
-                  >
-                    +
-                  </span>
-                </summary>
-                <p className="max-w-3xl pb-6 pr-10 text-base leading-7 text-[#61666e]">
-                  {faq.answer}
-                </p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section
         className="border-b border-black/10 bg-white py-10 sm:py-20"
         aria-labelledby="shockwave-pricing-heading"
       >
@@ -296,8 +267,7 @@ export default function ShockwaveLandingPage({
               </h2>
             </div>
             <p className="max-w-2xl text-pretty text-lg leading-8 text-[#61666e]">
-              Focused shockwave care is self-pay. Dr. Wu selects treatment options
-              based on your assessment and goals.
+              If you’re new here, start with an evaluation. Dr. Wu checks whether focused shockwave is right for you before treatment.
             </p>
           </div>
 
@@ -337,8 +307,7 @@ export default function ShockwaveLandingPage({
                   </span>
                 </div>
                 <p className="mt-4 text-sm leading-6 text-[#61666e]">
-                  The $200 total covers the initial evaluation and treatment of one area.
-                  Dr. Wu evaluates you before your first shockwave treatment.
+                  The self-pay evaluation is $200. If Dr. Wu recommends focused shockwave for one area during that visit, the total stays $200.
                 </p>
               </article>
               <article className="border border-black/10 bg-[#f6f2eb] p-7 sm:p-8">
@@ -346,10 +315,9 @@ export default function ShockwaveLandingPage({
                   Using insurance
                 </p>
                 <p className="mt-4 text-sm leading-6 text-[#61666e]">
-                  Shockwave remains self-pay. If your plan includes applicable
-                  physical therapy benefits, the evaluation and other eligible
-                  PT services may be covered or reimbursable after your
-                  deductible is met. Coverage depends on your individual plan.
+                  Your plan may cover eligible PT services. Shockwave is
+                  a separate self-pay charge.{" "}
+                  <a href="/insurance-pricing/#insurance" className="underline">Check your PT benefits →</a>
                 </p>
               </article>
             </div>
@@ -392,6 +360,7 @@ export default function ShockwaveLandingPage({
           </div>
 
           <div className="mt-10 divide-y divide-black/15 border-y border-black/15">
+            <p className="py-4">These are options. Your visit may involve just one of them.</p>
             {page.steps.map((step, index) => (
               <details key={step.number} className="group">
                 <summary className="flex cursor-pointer list-none items-center gap-4 py-5 text-lg font-medium">
@@ -435,181 +404,51 @@ export default function ShockwaveLandingPage({
         </div>
       </section>
 
-      <section className="border-b border-black/10 bg-[#f6f2eb] py-10 sm:py-20">
-        <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
+      <section
+        id="questions"
+        className="border-b border-black/10 bg-white py-10 sm:py-16"
+      >
+        <div className="mx-auto max-w-4xl px-6">
           <div>
             <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#a6441d]">
-              How it works
+              Questions
             </p>
-            <h2 className="mt-5 max-w-[12ch] text-balance font-display text-[clamp(2.6rem,5vw,5rem)] font-bold leading-[0.95] tracking-[-0.06em]">
-              Mechanical energy. Clinical context.
+            <h2 className="mt-5 font-display text-[clamp(2.7rem,5vw,5rem)] font-bold leading-[0.95] tracking-[-0.06em]">
+              Shockwave FAQ
             </h2>
           </div>
-          <div>
-            <p className="max-w-2xl text-pretty text-lg leading-8 text-[#61666e]">
-              Shockwave therapy delivers acoustic mechanical energy into
-              musculoskeletal tissue. The stimulus may influence processes
-              involved in pain modulation, cellular signaling,
-              circulation-related responses, and tissue remodeling.
-            </p>
-            <p className="mt-5 max-w-2xl text-pretty text-base leading-7 text-[#61666e]">
-              It is not appropriate for every condition or every patient.
-              Treatment begins with an assessment to determine whether shockwave
-              is appropriate and which tissues or regions should be addressed.
-            </p>
-            <div className="mt-9 grid grid-cols-2 gap-3 sm:grid-cols-4">
-              {[
-                "Mechanical stimulus",
-                "Biological response",
-                "Pain modulation",
-                "Tissue remodeling",
-              ].map((item, index) => (
-                <div key={item} className="border-t border-black/15 pt-3">
-                  <span className="font-mono text-[9px] text-[#a6441d]">
-                    0{index + 1}
+          <div className="mt-10 divide-y divide-black/10 border-y border-black/10">
+            {shockwaveFaqs.map((faq) => (
+              <details key={faq.question} className="group py-1">
+                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-5 py-4 font-display text-lg font-bold tracking-[-0.025em] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a6441d]">
+                  {faq.question}
+                  <span
+                    className="text-2xl font-light text-[#a6441d] transition-transform group-open:rotate-45"
+                    aria-hidden="true"
+                  >
+                    +
                   </span>
-                  <p className="mt-1 text-sm font-medium leading-5">{item}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-b border-black/10 bg-white py-10 sm:py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="max-w-3xl">
-            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#a6441d]">
-              Two technologies · Different roles
-            </p>
-            <h2 className="mt-5 text-balance font-display text-[clamp(2.6rem,5vw,5rem)] font-bold leading-[0.95] tracking-[-0.06em]">
-              Broad when the region matters. Focused when precision matters.
-            </h2>
-          </div>
-          <div className="mt-12 grid gap-5 lg:grid-cols-2">
-            <article className="group overflow-hidden border border-black/10 bg-[#f6f2eb]">
-              <div className="relative aspect-[16/10] overflow-hidden">
-                <Image
-                  src="/assets/radial-shockwave-therapy-nyc.png"
-                  alt="Radial shockwave equipment used at YW Physical Therapy"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-[1.025]"
-                />
-              </div>
-              <div className="p-7 sm:p-9">
-                <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#a6441d]">
-                  Radial shockwave · Treat the region
+                </summary>
+                <p className="max-w-3xl pb-6 pr-10 text-base leading-7 text-[#61666e]">
+                  {faq.answer}
                 </p>
-                <h3 className="mt-4 font-display text-3xl font-bold tracking-[-0.045em]">
-                  Broader regional treatment.
-                </h3>
-                <p className="mt-4 text-base leading-7 text-[#61666e]">
-                  Radial shockwave distributes mechanical energy across a
-                  broader treatment area. It may be considered when surrounding
-                  muscle, fascia, or a larger symptomatic region is relevant.
-                </p>
-              </div>
-            </article>
-            <article className="group overflow-hidden border border-black/10 bg-[#101114] text-white">
-              <div className="relative aspect-[16/10] overflow-hidden">
-                <Image
-                  src="/assets/focused-shockwave-therapy-nyc.png"
-                  alt="Focused shockwave equipment used at YW Physical Therapy"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-[1.025]"
-                />
-              </div>
-              <div className="p-7 sm:p-9">
-                <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#ff9865]">
-                  Focused shockwave · Target the area
-                </p>
-                <h3 className="mt-4 font-display text-3xl font-bold tracking-[-0.045em]">
-                  More localized targeting.
-                </h3>
-                <p className="mt-4 text-base leading-7 text-white/65">
-                  Focused shockwave allows treatment to be directed toward a
-                  more localized and potentially deeper target when the
-                  assessment identifies a specific treatment site.
-                </p>
-              </div>
-            </article>
+              </details>
+            ))}
           </div>
-        </div>
-      </section>
-
-      <section className="border-b border-black/10 bg-[#101114] py-20 text-white sm:py-28">
-        <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[1fr_1fr] lg:items-center">
-          <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#ff9865]">
-              Why YW Physical Therapy
-            </p>
-            <h2 className="mt-5 max-w-[11ch] text-balance font-display text-[clamp(2.7rem,5.4vw,5.6rem)] font-bold leading-[0.94] tracking-[-0.065em]">
-              Technology is only part of the treatment.
-            </h2>
-          </div>
-          <div>
-            <p className="text-lg leading-8 text-white/65">
-              Devices do not determine where treatment should be applied, which
-              type of shockwave should be used, or what should happen afterward.
-              Clinical reasoning matters.
-            </p>
-            <div className="mt-8 grid grid-cols-2 gap-px bg-white/15 sm:grid-cols-3">
-              {[
-                "Symptomatic tissue",
-                "Surrounding region",
-                "Movement",
-                "Functional loading",
-                "Activity demands",
-                "Rehab progression",
-              ].map((item) => (
-                <div
-                  key={item}
-                  className="bg-[#101114] p-4 text-sm text-white/70"
-                >
-                  {item}
-                </div>
-              ))}
-            </div>
-            <div className="mt-9 border-t border-white/15 pt-6">
-              <p className="font-display text-xl font-bold">
-                Yu-Kuang (Eric) Wu, PT, PhD
-              </p>
-              <p className="mt-1 text-sm text-white/55">
-                Doctor of Physical Therapy-led care with a rehabilitation
-                science background.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-b border-black/10 bg-[#f6f2eb] py-10 sm:py-20">
-        <div className="mx-auto max-w-4xl px-6 text-center">
-          <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#a6441d]">
-            Clinical fit comes first
-          </p>
-          <h2 className="mt-5 text-balance font-display text-[clamp(2.7rem,5vw,5rem)] font-bold leading-[0.95] tracking-[-0.06em]">
-            Is shockwave right for you?
-          </h2>
-          <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-8 text-[#61666e]">
-            {page.candidateCopy}
-          </p>
         </div>
       </section>
 
       <section className="bg-[#a6441d] py-20 text-white sm:py-28">
         <div className="mx-auto max-w-5xl px-6 text-center">
           <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/70">
-            Assessment before technology
+            Midtown Manhattan · Near Penn Station
           </p>
           <h2 className="mx-auto mt-5 max-w-[15ch] text-balance font-display text-[clamp(2.8rem,6vw,6rem)] font-bold leading-[0.92] tracking-[-0.065em]">
-            Find out whether shockwave fits your condition.
+            Book a visit with Dr. Wu.
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-8 text-white/75">
-            Treatment begins with understanding the presentation—not simply
-            applying a device to the painful area.
+            Use the physical therapy calendar for shockwave visits.
+            Questions before booking? <a className="underline" href="tel:3475715717">Call 347-571-5717</a>.
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <BookingButton

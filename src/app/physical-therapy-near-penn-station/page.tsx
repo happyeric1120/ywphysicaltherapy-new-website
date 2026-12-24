@@ -12,17 +12,17 @@ const MOVEMENT_ANALYSIS_BOOKING_URL =
   "https://calendar.app.google/6eVxmMNoQJB1ccam7";
 
 export const metadata: Metadata = {
-  title: "Body Reset Physical Therapy NYC | YW Physical Therapy",
+  title: "Physical Therapy Near Penn Station NYC | YW Physical Therapy",
   description:
-    "Body Reset physical therapy in Midtown Manhattan near Penn Station. Movement analysis, Human System Reset™, hands-on care, recovery technology, and strength retraining.",
+    "Get 50 minutes of one-on-one physical therapy with Dr. Wu in Midtown Manhattan. See first visit fees, what to expect and how to book near Penn Station.",
   alternates: {
     canonical:
       "https://ywphysicaltherapy.com/physical-therapy-near-penn-station",
   },
   openGraph: {
-    title: "Body Reset Physical Therapy NYC | YW Physical Therapy",
+    title: "Physical Therapy Near Penn Station NYC | YW Physical Therapy",
     description:
-      "One-on-one Body Reset care for pain, posture, movement compensation, and recurring injuries near Penn Station in Midtown Manhattan.",
+      "One-on-one physical therapy for pain and recurring injuries near Penn Station in Midtown Manhattan.",
     url: "https://ywphysicaltherapy.com/physical-therapy-near-penn-station",
     siteName: "YW Physical Therapy",
     locale: "en_US",
@@ -41,12 +41,12 @@ const conditions = [
 
 const faqs = [
   {
-    q: "Is Body Reset different from the Human System Reset™ method?",
-    a: "Body Reset is the musculoskeletal side of Human System Reset™: movement analysis, hands-on treatment, recovery technology, and strength retraining for pain, posture, and recurring movement problems.",
+    q: "Do I need to choose a treatment before I book?",
+    a: "No. Book a PT evaluation. Dr. Wu will ask about your goals, check how you move and explain your options. If you use insurance for PT, shockwave is a separate self-pay charge.",
   },
   {
-    q: "Is movement analysis a separate service?",
-    a: "Movement analysis is usually the REVEAL phase of the same process. It can be booked as a focused assessment, but the findings are meant to guide treatment, exercise, and recovery strategy.",
+    q: "Do I need a separate movement assessment?",
+    a: "Dr. Wu checks how you move during your PT evaluation. You can also book movement analysis on its own.",
   },
   {
     q: "What types of pain is this for?",
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "What if I already tried physical therapy?",
-    a: "Many clients come in after prior care helped temporarily but did not change the underlying pattern. The first step is to reassess how the whole system is loading, compensating, and protecting.",
+    a: "Tell Dr. Wu which exercises helped and when your symptoms came back. Together you’ll test the movement that still bothers you and decide what to change.",
   },
 ];
 
@@ -107,9 +107,10 @@ export default function PainAndMovementPage() {
           film="movement_assessment"
           cta="Book a PT evaluation"
         >
-          Initial evaluation · $200. Work one-on-one with Dr. Wu. Start with the
-          movement that bothers you, whether it’s climbing stairs, sitting at
-          work or running.
+          Work directly with Dr. Wu for 50 minutes. Start with what hurts
+          when you climb stairs, sit at work or run.
+          <br />
+          <strong>First visit · $200 self-pay</strong>
         </Opening>
         <section id="conditions" className="pad light pair">
           <div>
@@ -131,15 +132,19 @@ export default function PainAndMovementPage() {
         </section>
         <section className="pad pair">
           <div>
-            <span className="tag">Body Reset · Your first visit</span>
-            <h2>From assessment to exercise.</h2>
+            <span className="tag">Your first visit</span>
+            <h2>What happens in 50 minutes?</h2>
             <p>
-              First we check mobility, strength and how you handle load. We may
-              use hands-on care or targeted technology, then practice a movement
-              you can repeat at home.
+              Show Dr. Wu a movement that hurts. He’ll check your strength
+              and mobility, explain what he sees and work with you on an
+              exercise you can repeat at home.
+            </p>
+            <p>
+              At your next visit, you’ll try the same movement again and
+              adjust your plan based on what feels easier or still hurts.
             </p>
             <a className="pill" href="/insurance-pricing/">
-              PT evaluation · $200 ↗
+              Check fees &amp; insurance →
             </a>
           </div>
           <div className="tools">

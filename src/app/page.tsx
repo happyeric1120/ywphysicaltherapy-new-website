@@ -1,5 +1,4 @@
 import ClinicDirections from "@/components/ClinicDirections";
-import ClinicianLink from "@/components/ClinicianLink";
 import { CareHeader } from "@/components/Care";
 import type { Metadata } from "next";
 
@@ -7,7 +6,7 @@ export const metadata: Metadata = {
   title:
     "Physical Therapy & Shockwave Therapy in Midtown NYC | YW Physical Therapy",
   description:
-    "One-on-one physical therapy, AI Movement Analysis, shockwave therapy, and recovery-focused Human System Reset™ services in Midtown Manhattan.",
+    "Spend 50 minutes one-on-one with Dr. Wu near Penn Station. Explore physical therapy, focused shockwave, visit fees and insurance options in Midtown Manhattan.",
   keywords:
     "physical therapy NYC, movement analysis NYC, shockwave therapy NYC, Human System Reset, recovery assessment NYC, physical therapy Midtown Manhattan",
   alternates: {
@@ -16,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Physical Therapy & Shockwave Therapy | YW Physical Therapy NYC",
     description:
-      "A Midtown Manhattan clinic for pain, recovery, movement analysis, shockwave therapy, and progress tracking.",
+      "One-on-one care with Dr. Wu near Penn Station. See what happens at your first visit, compare prices and book a time.",
     url: "https://ywphysicaltherapy.com",
     siteName: "YW Physical Therapy",
     type: "website",
@@ -33,12 +32,6 @@ const pt = "/physical-therapy-near-penn-station/",
   bio = "/about-dr-eric-wu/",
   pricing = "/insurance-pricing/";
 const maps = "https://maps.app.goo.gl/o1A2ubZQXV9teScC6";
-const steps = [
-  ["Reveal", "movement_assessment", "Measure how you move."],
-  ["Release", "shockwave_with_pt", "Address barriers to movement."],
-  ["Restore", "exercise", "Practice control under load."],
-  ["Reinforce", "running_recovered", "Build strength for everyday life."],
-];
 const reviews = [
   [
     "MC C",
@@ -62,33 +55,33 @@ export default function HomePage() {
         <div className="lead">
           <span className="tag">Midtown Manhattan · Near Penn Station</span>
           <h1>
-            Move beyond
+            One-on-one
             <br />
-            <i>persistent pain.</i>
+            <i>physical therapy.</i>
           </h1>
           <p>
-            Focused and radial shockwave therapy and one-on-one physical therapy
-            with Dr. Wu in Midtown Manhattan.
+            Every PT visit is 50 minutes with Dr. Wu. Together, you’ll work
+            on the movements that hurt and track what gets easier.
           </p>
           <div className="actions">
-            <a className="pill" href="/shockwave-therapy-nyc/">
-              Shockwave therapy & pricing →
-            </a>
-            <a href={BOOKING_URL}>Book a PT evaluation ↗</a>
+            <a className="pill" href={BOOKING_URL}>Book a PT evaluation ↗</a>
+            <a href="/shockwave-therapy-nyc/">Shockwave &amp; pricing →</a>
           </div>
         </div>
       </section>
       <aside>
         <a data-review href={maps}>
-          ★ 5.0 on Google
+          ★ Google reviews
         </a>
-        <span>One clinician, start to finish</span>
-        <a href={pricing}>See pricing →</a>
+        <span>PT evaluation · $200</span>
+        <a href={pricing}>Fees &amp; insurance →</a>
       </aside>
       <section data-area="concerns" className="light concerns">
         <div>
           <h2>What brings you in?</h2>
-          <ClinicianLink />
+          <p>Unsure where to start? Book a PT evaluation. Dr. Wu will help
+            you decide which treatment fits.</p>
+          <a href={pt}>What to expect at your first visit →</a>
         </div>
         <div className="concern-links">
           {[
@@ -109,35 +102,59 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+      <section className="pair pad" id="about" data-area="about">
+        <Image
+          src="/clinic/dr-wu.webp"
+          width={960}
+          height={1280}
+          alt="Dr. Yu-Kuang Wu in the Midtown treatment room"
+        />
+        <div>
+          <span className="tag">Your physical therapist</span>
+          <h2>Dr. Yu-Kuang Wu,<br /><i>PT, PhD</i></h2>
+          <p>
+            I’m Eric. I see one patient at a time, from the first evaluation
+            through the last visit. My research focused on how people regain
+            movement.
+          </p>
+          <p>
+            If your knee hurts on the stairs, we’ll start with a step.
+            I’ll watch how you move, guide you through an exercise and
+            check that same step again to see what’s changed.
+          </p>
+          <a href={bio}>Meet Dr. Wu →</a>
+        </div>
+      </section>
       <section className="pair feature" data-area="shockwave-feature">
         <figure className="sw-demo">
           <Film name="shockwave_with_pt" label="Shockwave therapy" />
           <figcaption>AI-generated demonstration</figcaption>
         </figure>
         <div className="pad">
-          <span className="tag">Physical Therapy · Midtown NYC</span>
+          <span className="tag">Focused &amp; radial shockwave</span>
           <h2>
             Shockwave
             <br />
             <i>therapy.</i>
           </h2>
           <p>
-            Dr. Wu assesses your pain and movement before choosing focused or
-            radial shockwave therapy.
+            If heel or tendon pain keeps coming back, Dr. Wu can check
+            whether shockwave makes sense for you.
           </p>
           <p>
-            Focused shockwave only · $150 per area.
+            Focused shockwave alone · $150 per area
             <br />
-            Initial evaluation + one area · $200 self-pay.
+            Evaluation + focused shockwave for one area · $200 total
           </p>
+          <p>Using insurance for PT? Shockwave is a separate self-pay charge.</p>
           <a className="pill" href="/shockwave-therapy-nyc/">
-            Explore shockwave care ↗
+            See how shockwave works →
           </a>
         </div>
       </section>
-      <section className="pad light" data-area="reviews">
+      <section className="pad" data-area="reviews">
         <a className="tag" data-review href={maps}>
-          ★ 5.0 on Google ↗
+          ★ Google reviews ↗
         </a>
         <div className="quotes">
           {reviews.map(([author, text]) => (
@@ -151,153 +168,26 @@ export default function HomePage() {
           personal experiences and are not a guarantee of future outcomes.
         </small>
       </section>
-      <section className="pad light" data-area="paths">
-        <span className="tag">Choose your care</span>
-        <div className="pair paths">
-          {[
-            [
-              pt,
-              "movement_assessment",
-              "Physical Therapy",
-              "For pain and injury in your neck, back, shoulder, knee or tendons.",
-            ],
-            [
-              reset,
-              "compression_redlight",
-              "Recovery & Wellness",
-              "For training load, stress and fatigue.",
-            ],
-          ].map(([href, img, title, copy]) => (
-            <a key={title} href={href}>
-              <Image
-                src={"/home/" + img + ".jpg"}
-                width={720}
-                height={900}
-                alt=""
-              />
-              <h2>{title} ↗</h2>
-              <p>{copy}</p>
-            </a>
-          ))}
-        </div>
-        <small>
-          Demonstrations feature AI-generated people in clinic settings.
-        </small>
-      </section>
-      <section className="pair feature" id="session" data-area="session">
-        <Film name="redlight_bed" label="Red-light mat demonstration" />
-        <div className="pad">
-          <span className="tag">Human System Reset™</span>
-          <h2>
-            One session.
-            <br />
-            <i>Full stack.</i>
-          </h2>
-          <p>
-            We start with assessment. In physical therapy, your plan may include
-            hands-on care, shockwave, or laser.
-          </p>
-          <p>
-            Full sessions close with a guided reset. Compression boots, red
-            light and taVNS can also be part of a standalone recovery visit.
-          </p>
-          <a href={BOOKING_URL} className="pill">
-            Book a Reset session ↗
-          </a>
-        </div>
-      </section>
-      <section className="pad light" data-area="method">
-        <h2>Start with measurement.</h2>
-        <div className="quad">
-          {steps.map(([title, img, copy], i) => (
-            <div key={img}>
-              <Image
-                src={"/home/" + img + ".jpg"}
-                width={720}
-                height={900}
-                alt=""
-              />
-              <h3>
-                0{i + 1} / {title}
-              </h3>
-              <p>{copy}</p>
-            </div>
-          ))}
-        </div>
-        <a href={pt}>Explore physical therapy →</a>
-      </section>
-      <section className="pair pad" data-area="tools">
+      <section className="pair pad light" id="session" data-area="session">
         <div>
-          <span className="tag">Treatment technology</span>
-          <h2>
-            Tools selected
-            <br />
-            <i>for your visit.</i>
-          </h2>
-          <p>Your assessment guides tool selection.</p>
-          <a href={pricing}>View pricing →</a>
+          <span className="tag">Your first visit</span>
+          <h2>What should I book?</h2>
+          <p>
+            For pain or an injury, start with a 50-minute PT evaluation.
+            Dr. Wu will help you choose the next step. For muscle recovery
+            after training, explore recovery and wellness visits.
+          </p>
+          <a className="pill" href="/book/">Book a visit →</a>
         </div>
         <div className="tools">
-          {[
-            ["Focused & radial shockwave", "shockwave-therapy-nyc"],
-            ["Class IV laser", "laser-therapy-nyc"],
-            ["Compex EMS", "compex-ems-nyc"],
-            ["Compression boots & red light", "human-system-reset"],
-            ["PEMF mat", "neural-regulation"],
-          ].map(([t, url]) => (
-            <a key={t} href={"/" + url + "/"}>
-              {t}
-              <span>↗</span>
-            </a>
-          ))}
+          <a href={pt}>Physical therapy <span>→</span></a>
+          <a href="/shockwave-therapy-nyc/">Shockwave therapy <span>→</span></a>
+          <a href="/ai-movement-evaluation/">AI movement assessment <span>→</span></a>
+          <a href={reset}>Recovery &amp; wellness <span>→</span></a>
+          <a href={pricing}>Fees &amp; insurance <span>→</span></a>
         </div>
       </section>
-      <section className="pair pad light" data-area="measure">
-        <Image
-          width={1000}
-          height={700}
-          src="/home/report.webp"
-          alt="Example movement analysis report"
-        />
-        <div>
-          <span className="tag">Progress tracking</span>
-          <h2>Technology supports the plan.</h2>
-          <p>
-            Compare your baseline with follow-up visits. We track movement
-            quality with clinical evaluation and AI movement analysis, and
-            recovery readiness with Polar H10 heart rate variability
-            measurements.
-          </p>
-          <a href="/ai-movement-evaluation/">Explore movement analysis →</a>
-          <br />
-          <a href="https://calendar.app.google/1BkTPd9xWbbQi4v49">
-            Book an HRV assessment ↗
-          </a>
-        </div>
-      </section>
-      <section className="pair pad" id="about" data-area="about">
-        <Image
-          src="/clinic/dr-wu.webp"
-          width={960}
-          height={1280}
-          alt="Dr. Yu-Kuang Wu in the Midtown treatment room"
-        />
-        <div>
-          <span className="tag">Your physical therapist</span>
-          <h2>
-            Dr. Yu-Kuang Wu,
-            <br />
-            <i>PT, PhD</i>
-          </h2>
-          <p>
-            Dr. Wu’s doctoral research focused on neuroplasticity and mobility
-            recovery. At YW, you work one-on-one with him from your first
-            assessment through discharge.
-          </p>
-          <a href={bio}>Full bio →</a>
-        </div>
-      </section>
-      <section className="pair pad light" id="visit" data-area="visit">
+      <section className="pair pad" id="visit" data-area="visit">
         <div>
           <span className="tag">Two blocks from Penn Station</span>
           <h2>Visit Midtown</h2>
@@ -310,7 +200,7 @@ export default function HomePage() {
           <a href="mailto:info@ywphysicaltherapy.com">Email us</a>
           <p>
             <a className="pill" href={BOOKING_URL}>
-              Book your assessment ↗
+              Book a PT evaluation ↗
             </a>
           </p>
         </div>

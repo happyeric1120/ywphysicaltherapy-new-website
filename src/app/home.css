@@ -131,6 +131,27 @@
   margin: 16px 0 26px;
   color: #dedbd5;
 }
+.yw .hero .tag {
+  color: #ffb88e;
+  text-shadow: 0 1px 4px #000;
+}
+.yw .lead p {
+  text-wrap: pretty;
+}
+.yw .intro p strong {
+  font-weight: 650;
+  color: white;
+}
+.yw .hero h1 {
+  font-size: clamp(60px, 7.4vw, 146px);
+}
+.yw .hero .actions a:last-child {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
 .yw .lead p {
   font-size: clamp(17px, 1.35vw, 23px);
   color: white;
@@ -223,7 +244,7 @@
 .yw blockquote {
   font: clamp(22px, 1.9vw, 35px) / 1.28 Georgia;
 }
-.yw strong {
+.yw blockquote strong {
   display: block;
   font: 500 14px var(--font-inter);
   margin-top: 20px;
@@ -288,6 +309,12 @@
   .yw .tag {
     font-size: 10px;
     letter-spacing: 0.04em;
+  }
+  .yw .hero h1 {
+    font-size: min(11.7vw, 68px);
+  }
+  .yw .hero .actions {
+    gap: 4px 18px;
   }
   .yw .lead p {
     font-size: 16px;
@@ -387,7 +414,7 @@ main:has(.yw) + footer a {
   margin-left: 10px;
   font-weight: 700;
 }
-.care .light .tools a {
+.yw .light .tools a {
   border-color: #93897b80;
 }
 .care .tools a {

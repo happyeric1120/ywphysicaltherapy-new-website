@@ -38,22 +38,22 @@ const sharedSteps = {
   assessment: {
     number: "01",
     label: "Assess",
-    title: "Find the treatment target.",
+    title: "Check what hurts",
   },
   radial: {
     number: "02",
     label: "Region",
-    title: "Treat the broader region.",
+    title: "Radial shockwave for a wider area",
   },
   focused: {
     number: "03",
     label: "Target",
-    title: "Direct energy with precision.",
+    title: "Focused shockwave for a specific spot",
   },
   softTissue: {
     number: "04",
     label: "System",
-    title: "Address related muscle regions.",
+    title: "Work on nearby muscles",
   },
 };
 
@@ -69,23 +69,23 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
     heroDescription:
       "A comprehensive, assessment-driven approach that may combine radial shockwave, focused shockwave, and physical therapy for selected musculoskeletal presentations.",
     concernLabel: "General Shockwave Care",
-    conditionHeading: "A treatment strategy—not a one-device session.",
+    conditionHeading: "What makes the pain worse?",
     conditionIntro:
-      "The painful spot is only one part of the picture. Assessment may consider symptoms, movement, loading tolerance, the surrounding region, and the role each treatment tool may play.",
+      "Tell Dr. Wu what you’ve stopped doing because of pain. He’ll watch you move and ask what changes as you repeat the activity.",
     assessmentPoints: [
-      "symptom location and behavior",
-      "movement and loading tolerance",
-      "surrounding muscular involvement",
-      "relevant functional demands",
+      "Where do you feel pain?",
+      "What brings it on?",
+      "What feels different after rest?",
+      "What do you want to do again?",
     ],
     rehabCopy:
       "Depending on the examination, the plan may include movement strategies, progressive loading, mobility, strengthening, or activity modification. Shockwave does not replace rehabilitation.",
     candidateCopy:
-      "Shockwave may be considered for selected persistent tendon, plantar, muscle, and myofascial presentations when clinically appropriate.",
+      "For persistent heel, tendon or muscle pain, Dr. Wu may suggest shockwave alongside exercises you can practice at home.",
     steps: [
       {
         ...sharedSteps.assessment,
-        description: "Evaluate symptoms, movement, loading tolerance, and surrounding muscular or soft-tissue involvement before choosing a device or treatment site.",
+        description: "Show Dr. Wu the activity you want to get back to. He checks where it hurts and how you move.",
         visualNote: "General musculoskeletal assessment",
         image: {
           src: "/assets/shockwave/low-back/assessment.png",
@@ -94,7 +94,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.radial,
-        description: "Radial shockwave may be used across a broader symptomatic or mechanically related region when examination findings support that approach.",
+        description: "Dr. Wu may use radial shockwave across a broader area of sore muscle.",
         visualNote: "Radial shockwave · broader region",
         image: {
           src: "/assets/shockwave/tendon/radial.jpg",
@@ -103,7 +103,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.focused,
-        description: "Focused shockwave may be directed toward a selected localized tissue or symptomatic area when clinically appropriate.",
+        description: "Dr. Wu may use focused shockwave when he finds a specific spot to treat.",
         visualNote: "Focused shockwave · localized target",
         image: {
           src: "/assets/shockwave/plantar/focused.png",
@@ -112,7 +112,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.softTissue,
-        description: "Percussive or vibration-based treatment may be used for surrounding muscle groups when clinically appropriate.",
+        description: "Gentle vibration or percussion may be used on nearby muscles.",
         visualNote: "Rapid Release · related muscle region",
         image: {
           src: "/assets/shockwave/low-back/rapid-release.png",
@@ -122,8 +122,8 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       {
         number: "05",
         label: "Rebuild",
-        title: "Reconnect movement and capacity.",
-        description: "Selected exercise may connect the treatment session with movement control, progressive loading, and the functional goals that matter to the patient.",
+        title: "Practice a movement you want to regain",
+        description: "Practice a movement that matters to you, then check how it feels at the next visit.",
         visualNote: "Guided exercise · movement integration",
         image: {
           src: "/assets/shockwave/tendon/exercise.jpg",
@@ -137,29 +137,29 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
     path: "/shockwave-tendon-pain-nyc",
     title: "Shockwave Therapy for Tendon Pain NYC | YW Physical Therapy",
     metaDescription:
-      "Explore shockwave therapy for selected Achilles, elbow, patellar and other tendon problems in Midtown Manhattan.",
+      "Achilles, elbow or knee tendon pain? See how Dr. Wu evaluates tendon pain in Midtown Manhattan, when shockwave may fit and what a visit costs.",
     eyebrow: "Tendon Pain · Focused + Radial Shockwave",
     h1: "Shockwave Therapy for Tendon Pain in NYC",
     heroDescription:
       "A comprehensive approach for selected tendon problems combining regional radial shockwave, targeted focused shockwave, and rehabilitation.",
     concernLabel: "Tendon Pain",
-    conditionHeading: "Look beyond one painful point.",
+    conditionHeading: "When does your tendon hurt?",
     conditionIntro:
-      "Persistent tendon pain may involve the tendon, muscle-tendon unit, surrounding tissues, movement, and the way the area is being loaded. Not every tendon condition is appropriate for shockwave.",
+      "Pain during a run, a lift or the next morning can tell different stories. Dr. Wu checks the movement that brings on your symptoms.",
     assessmentPoints: [
-      "symptom location",
-      "tendon loading tolerance",
-      "mobility and muscle function",
-      "activity and training demands",
+      "Which movement hurts?",
+      "How much weight can you lift?",
+      "Does it hurt more the next day?",
+      "Has your training changed recently?",
     ],
     rehabCopy:
       "The next step may include progressive loading, movement modification, and gradual return to functional or athletic activity based on examination findings.",
     candidateCopy:
-      "Selected Achilles, elbow, patellar, rotator cuff, or calcific shoulder presentations may be discussed after a clinical assessment.",
+      "If your Achilles, elbow, knee or shoulder hurts during activity, Dr. Wu will check the tendon and discuss whether shockwave fits your situation.",
     steps: [
       {
         ...sharedSteps.assessment,
-        description: "Assess symptom location, tendon loading tolerance, mobility, muscle function, and the demands that matter to the patient.",
+        description: "Dr. Wu checks how your tendon responds when you push, pull or lift.",
         visualNote: "Tendon loading assessment",
         image: {
           src: "/assets/shockwave/tendon/assessment.png",
@@ -168,7 +168,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.radial,
-        description: "Radial shockwave may be applied across the broader muscle-tendon region based on examination findings.",
+        description: "Radial shockwave may be used over the muscle near the tendon.",
         visualNote: "Radial shockwave · muscle-tendon region",
         image: {
           src: "/assets/shockwave/tendon/radial.jpg",
@@ -177,7 +177,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.focused,
-        description: "Focused shockwave may then be directed toward a selected localized tendon treatment site when appropriate.",
+        description: "Focused shockwave may be used at a specific point along the tendon.",
         visualNote: "Focused shockwave · selected tendon site",
         image: {
           src: "/assets/shockwave/tendon/focused.png",
@@ -186,7 +186,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.softTissue,
-        description: "Rapid Release or another vibration-based technique may be used for related muscle regions when appropriate.",
+        description: "Dr. Wu may use vibration on muscles that work with the tendon.",
         visualNote: "Rapid Release · related muscle group",
         image: {
           src: "/assets/shockwave/tendon/rapid-release.jpg",
@@ -196,8 +196,8 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       {
         number: "05",
         label: "Rebuild",
-        title: "Reload the tendon with purpose.",
-        description: "Selected exercise may be used to reconnect the treatment session with tendon loading, lower-limb control, and a gradual return to meaningful activity.",
+        title: "Practice a movement you want to regain",
+        description: "You’ll discuss how to gradually add more weight or repetitions as you get back to activity.",
         visualNote: "Guided exercise · tendon loading",
         image: {
           src: "/assets/shockwave/tendon/exercise.jpg",
@@ -211,29 +211,29 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
     path: "/shockwave-plantar-fasciitis-nyc",
     title: "Shockwave Therapy for Plantar Fasciitis NYC | YW Physical Therapy",
     metaDescription:
-      "Explore focused and radial shockwave therapy for selected plantar fasciitis and heel pain presentations in Midtown Manhattan.",
+      "Heel pain with your first steps? Learn how Dr. Wu assesses plantar fasciitis in Midtown Manhattan. Compare shockwave options, prices and appointment times.",
     eyebrow: "Plantar Fasciitis + Heel Pain",
     h1: "Shockwave Therapy for Plantar Fasciitis & Heel Pain in NYC",
     heroDescription:
       "A structured treatment approach that looks beyond the painful spot and considers the heel, plantar region, calf, and movement factors that may contribute to persistent symptoms.",
     concernLabel: "Plantar Fasciitis + Heel Pain",
-    conditionHeading: "Heel pain can involve more than the heel.",
+    conditionHeading: "When do you feel heel pain?",
     conditionIntro:
-      "The assessment may include the plantar region, calf, ankle mobility, foot loading, walking tolerance, and other factors that may influence stress on the heel.",
+      "Tell Dr. Wu about your first steps in the morning and how your heel feels after a longer walk. He’ll check your foot, ankle and calf.",
     assessmentPoints: [
-      "heel pain location",
-      "walking tolerance",
-      "ankle mobility and calf function",
-      "foot loading",
+      "Where on your heel does it hurt?",
+      "How far can you walk comfortably?",
+      "Can you rise onto your toes?",
+      "How does it feel to stand on one foot?",
     ],
     rehabCopy:
       "Recommendations may include calf and foot loading, mobility work, footwear or activity modification, and gradual progression of walking or athletic demands.",
     candidateCopy:
-      "Shockwave may be considered for selected persistent plantar or heel pain presentations after an assessment confirms an appropriate musculoskeletal target.",
+      "If your heel still hurts when you walk, Dr. Wu can check whether the painful area is suitable for shockwave.",
     steps: [
       {
         ...sharedSteps.assessment,
-        description: "Review heel pain location, walking tolerance, plantar sensitivity, ankle mobility, calf function, and foot loading.",
+        description: "Dr. Wu checks how you walk and how well your ankle moves.",
         visualNote: "Foot and ankle assessment",
         image: {
           src: "/assets/shockwave/plantar/assessment.png",
@@ -242,7 +242,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.radial,
-        description: "Radial shockwave may be used across the broader plantar, heel, or calf region as clinically appropriate.",
+        description: "Radial shockwave may be used across the sole of your foot or calf.",
         visualNote: "Radial shockwave · broader foot/calf region",
         image: {
           src: "/assets/shockwave/plantar/radial.jpg",
@@ -251,7 +251,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.focused,
-        description: "Focused shockwave may be directed toward a selected localized plantar or heel region when appropriate.",
+        description: "Focused shockwave may be used on a small area near your heel.",
         visualNote: "Focused shockwave · selected heel target",
         image: {
           src: "/assets/shockwave/plantar/focused.png",
@@ -260,7 +260,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.softTissue,
-        description: "Rapid Release or another vibration-based technique may be used for related calf or lower-leg musculature.",
+        description: "Dr. Wu may use vibration on your calf or nearby muscles.",
         visualNote: "Rapid Release · calf region",
         image: {
           src: "/assets/shockwave/plantar/rapid-release.jpg",
@@ -270,8 +270,8 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       {
         number: "05",
         label: "Rebuild",
-        title: "Reload the foot with control.",
-        description: "Selected exercise may reconnect the treatment session with foot control, progressive loading, and walking or activity demands.",
+        title: "Practice a movement you want to regain",
+        description: "Practice a foot or calf exercise and discuss how to build up walking time.",
         visualNote: "Guided exercise · foot loading",
         image: {
           src: "/assets/shockwave/plantar/exercise.png",
@@ -285,29 +285,29 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
     path: "/shockwave-low-back-pain-nyc",
     title: "Shockwave Therapy for Low Back Pain NYC | YW Physical Therapy",
     metaDescription:
-      "Explore an assessment-driven shockwave approach for selected muscular and soft-tissue contributors to persistent low back pain in Midtown Manhattan.",
+      "See how Dr. Wu evaluates low back pain in Midtown Manhattan and when shockwave may be an option for muscle pain. Check prices and availability.",
     eyebrow: "Selected Low Back Presentations",
-    h1: "Shockwave Therapy for Selected Low Back Pain in NYC",
+    h1: "Low Back Pain in NYC: Is Shockwave Right for You?",
     heroDescription:
       "A physical therapist-guided approach for selected muscular and soft-tissue contributors to persistent low back discomfort.",
     concernLabel: "Low Back Discomfort",
-    conditionHeading: "First determine whether shockwave fits.",
+    conditionHeading: "Which movements bother your back?",
     conditionIntro:
-      "Low back symptoms can arise from many sources. Shockwave is not presented as a treatment that repairs discs, reverses arthritis, or corrects structural spinal changes.",
+      "Dr. Wu checks how you bend, stand and move your hips. Shockwave is not a treatment for spinal discs or arthritis.",
     assessmentPoints: [
-      "symptom behavior",
-      "lumbar and hip movement",
-      "functional tolerance",
-      "muscular and soft-tissue findings",
+      "When does your back hurt?",
+      "Can you bend to tie your shoes?",
+      "How long can you sit comfortably?",
+      "What happens when you stand up?",
     ],
     rehabCopy:
       "Treatment may include trunk and hip movement, progressive loading, mobility, strengthening, or activity modification based on the examination.",
     candidateCopy:
-      "Shockwave may be discussed only when the examination identifies a selected muscular or soft-tissue contributor that represents an appropriate treatment target.",
+      "Dr. Wu considers shockwave only when the exam points to a muscle or other soft tissue that may be contributing to your pain.",
     steps: [
       {
         ...sharedSteps.assessment,
-        description: "Evaluate symptom behavior, lumbar and hip movement, functional tolerance, muscular tenderness, and relevant loading patterns.",
+        description: "Dr. Wu checks how your back and hips move during tasks that bother you.",
         visualNote: "Lumbar and hip movement assessment",
         image: {
           src: "/assets/shockwave/low-back/assessment.png",
@@ -316,7 +316,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.radial,
-        description: "Radial shockwave may be applied to a broader selected paraspinal, gluteal, or related muscular region.",
+        description: "Radial shockwave may be used across a wider area of muscle near the back or hips.",
         visualNote: "Radial shockwave · broad muscular region",
         image: {
           src: "/assets/shockwave/low-back/radial.png",
@@ -325,7 +325,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.focused,
-        description: "Focused shockwave may be used for a selected localized muscular or soft-tissue treatment area when clinically appropriate.",
+        description: "Dr. Wu may use focused shockwave on a specific soft-tissue area identified during your exam.",
         visualNote: "Focused shockwave · localized soft-tissue target",
         image: {
           src: "/assets/shockwave/low-back/focused.jpg",
@@ -334,7 +334,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.softTissue,
-        description: "Rapid Release may be used for related paraspinal, gluteal, hip, or thoracolumbar musculature when clinically appropriate.",
+        description: "Dr. Wu may use vibration on muscles around the back or hips.",
         visualNote: "Rapid Release · related muscle region",
         image: {
           src: "/assets/shockwave/low-back/rapid-release.png",
@@ -344,8 +344,8 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       {
         number: "05",
         label: "Rebuild",
-        title: "Reconnect movement and control.",
-        description: "Selected movement and exercise may be used to connect the treatment session with trunk control, hip movement, and the activities that matter to the patient.",
+        title: "Practice a movement you want to regain",
+        description: "Practice bending, standing or lifting in a way you can repeat at home.",
         visualNote: "Guided exercise · movement integration",
         image: {
           src: "/assets/shockwave/low-back/exercise.png",
@@ -359,29 +359,29 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
     path: "/shockwave-neck-shoulder-pain-nyc",
     title: "Shockwave Therapy for Neck & Shoulder Pain NYC | YW Physical Therapy",
     metaDescription:
-      "Explore shockwave therapy for selected muscular and soft-tissue contributors to persistent neck and shoulder discomfort in Midtown Manhattan.",
+      "Pain when reaching or turning your head? See how Dr. Wu evaluates neck and shoulder pain in Midtown Manhattan and when shockwave may fit your care.",
     eyebrow: "Neck + Shoulder · Selected Musculoskeletal Targets",
     h1: "Shockwave Therapy for Neck & Shoulder Pain in NYC",
     heroDescription:
       "A targeted approach for selected muscular and soft-tissue contributors to persistent neck and shoulder discomfort.",
     concernLabel: "Neck + Shoulder Discomfort",
-    conditionHeading: "A careful assessment comes first.",
+    conditionHeading: "What happens when you reach or turn?",
     conditionIntro:
-      "Neck and shoulder discomfort may involve multiple muscular and movement-related contributors. Shockwave should be used only when the examination identifies an appropriate musculoskeletal target.",
+      "Show Dr. Wu where you feel discomfort when you turn your head, work at a desk or reach for a shelf.",
     assessmentPoints: [
-      "cervical and shoulder movement",
-      "symptom-provoking positions",
-      "scapular mechanics",
-      "work and functional demands",
+      "Can you look over your shoulder?",
+      "Does reaching overhead hurt?",
+      "What happens when you carry a bag?",
+      "Which desk positions feel comfortable?",
     ],
     rehabCopy:
       "Movement retraining, scapular exercise, strengthening, ergonomic strategies, and progressive loading may be incorporated based on the examination.",
     candidateCopy:
-      "Shockwave may be considered for selected posterior shoulder, periscapular, or other musculoskeletal targets—not for anterior neck or non-musculoskeletal structures.",
+      "For neck or shoulder pain, Dr. Wu may consider treatment around the back of the shoulder or shoulder blade. He does not apply shockwave to the front of the neck.",
     steps: [
       {
         ...sharedSteps.assessment,
-        description: "Assess cervical and shoulder movement, symptom-provoking positions, scapular mechanics, muscular findings, and work demands.",
+        description: "Dr. Wu checks what changes when you turn your head or raise your arm.",
         visualNote: "Cervical and shoulder movement assessment",
         image: {
           src: "/assets/shockwave/neck-shoulder/assessment.png",
@@ -390,7 +390,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.radial,
-        description: "Radial shockwave may be used for a broader selected upper trapezius, posterior shoulder, or periscapular muscular region.",
+        description: "Dr. Wu may use radial shockwave over a broader area around the upper back or shoulder.",
         visualNote: "Radial shockwave · posterior shoulder region",
         image: {
           src: "/assets/shockwave/neck-shoulder/radial.png",
@@ -399,7 +399,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.focused,
-        description: "Focused shockwave may be used for a selected localized and clinically appropriate shoulder target.",
+        description: "Focused shockwave may be used on a specific spot in the shoulder.",
         visualNote: "Focused shockwave · selected shoulder target",
         image: {
           src: "/assets/shockwave/neck-shoulder/focused.png",
@@ -408,7 +408,7 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       },
       {
         ...sharedSteps.softTissue,
-        description: "Rapid Release or another technique may be used for related periscapular or posterior shoulder musculature.",
+        description: "Dr. Wu may use vibration around the shoulder blade.",
         visualNote: "Rapid Release · periscapular region",
         image: {
           src: "/assets/shockwave/neck-shoulder/rapid-release.png",
@@ -418,8 +418,8 @@ export const shockwaveLandingPages: Record<ShockwaveLandingKey, ShockwaveLanding
       {
         number: "05",
         label: "Rebuild",
-        title: "Reconnect shoulder movement and control.",
-        description: "Selected exercise may be used to reconnect the treatment session with scapular control, shoulder movement, and progressive functional loading.",
+        title: "Practice a movement you want to regain",
+        description: "Try a reaching or lifting exercise and check how your shoulder moves.",
         visualNote: "Guided exercise · shoulder control",
         image: {
           src: "/assets/shockwave/neck-shoulder/exercise.png",
@@ -434,31 +434,31 @@ export const shockwaveFaqs = [
   {
     question: "Is shockwave therapy painful?",
     answer:
-      "Treatment can feel strong or uncomfortable depending on the area and sensitivity. Intensity can be adjusted based on tolerance and treatment goals.",
+      "You may feel strong tapping or discomfort. Tell Dr. Wu how it feels so he can adjust the intensity.",
   },
   {
     question: "What is the difference between radial and focused shockwave?",
     answer:
-      "Radial shockwave distributes energy across a broader region, while focused shockwave can direct energy toward a more localized treatment target. Either or both may be considered depending on the clinical presentation.",
+      "Radial shockwave covers a wider area. Focused shockwave targets a smaller spot.",
   },
   {
     question: "Do you always use both radial and focused shockwave?",
     answer:
-      "No. Treatment is individualized. The type of shockwave and treatment sequence depend on the assessment and clinical indication.",
+      "No. Dr. Wu recommends the type that best fits your exam and explains why.",
   },
   {
     question: "Is shockwave a replacement for exercise or physical therapy?",
     answer:
-      "No. Progressive loading, exercise, movement, and activity management often remain important parts of rehabilitation. Shockwave may be incorporated as one component of a broader plan.",
+      "No. Your plan may also include hands-on care and exercises for the activities you want to resume.",
   },
   {
     question: "How many sessions will I need?",
     answer:
-      "The number of visits varies with the condition, symptom duration, examination findings, response to treatment, and rehabilitation needs.",
+      "It depends on your symptoms and how you respond. Dr. Wu will review your progress with you before recommending further visits.",
   },
   {
     question: "Is shockwave covered by insurance?",
     answer:
-      "Shockwave is self-pay. If your plan includes applicable physical therapy benefits, the required evaluation and other eligible PT services may be covered or reimbursable after your deductible is met. Coverage depends on your individual plan.",
+      "Shockwave is self-pay. If you use insurance for physical therapy, shockwave is billed separately. PT coverage depends on your plan.",
   },
 ];

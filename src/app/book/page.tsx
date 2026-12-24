@@ -5,8 +5,8 @@ export default function Book() {
   return (
     <Care area="book">
       <Opening
-        title="Book"
-        accent="a visit."
+        title="Book your"
+        accent="visit."
         tag="01 / Choose a time"
         href={BOOKING_URL}
         cta="Open booking calendar"
@@ -24,23 +24,25 @@ export default function Book() {
                 Check insurance benefits →
               </a>
             </p>
-            <h3>Neural Regulation</h3>
-            <p>For an HRV and recovery visit, use the dedicated schedule.</p>
+            <h3>Recovery &amp; wellness</h3>
+            <p>For a heart rate variability (HRV) assessment, use the separate calendar.</p>
             <a href={hrv}>Open HRV calendar ↗</a>
+            <p><a href="/human-system-reset/">Compare recovery visits →</a></p>
+            <a href="tel:3475715717">Call to book Recovery Reset ↗</a>
           </div>
         }
       >
-        PT and shockwave evaluations share one calendar. Look for “Physical
-        Therapy Session.” New visits start with an evaluation.
+        <strong>New to the clinic? Start with a PT evaluation.</strong>
         <br />
-        <br />
-        <strong>Initial PT evaluation · $200</strong>
-        <br />
-        Focused shockwave only · $150 per area.
-        <br />
-        Initial evaluation + shockwave for one area · $200 total.
-        <br />
-        Shockwave is self-pay, even when you use insurance for PT.
+        Self-pay evaluation · $200. If Dr. Wu recommends focused shockwave
+        for one area at that visit, the total stays $200.
+        <br /><br />
+        Focused shockwave alone · $150 per area. If you use insurance for
+        PT, shockwave is a separate self-pay charge.
+        <br /><br />
+        For either visit, choose “60-Minute Physical Therapy Session.”
+        You’ll spend 50 minutes with Dr. Wu. The clinic reserves 10 minutes
+        between visits.
       </Opening>
       <section className="pad pair light">
         <div>

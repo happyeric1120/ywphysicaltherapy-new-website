@@ -32,9 +32,9 @@ export default function Reset() {
         <div>
           <span className="tag">01 / Muscle recovery</span>
           <h2>Recovery Reset</h2>
-          <p>Choose your time and preferred combination of tools.</p>
-          <a className="pill" href="/book/">
-            Book a Reset visit ↗
+          <p>Choose a session below, then call Dr. Wu to arrange a time.</p>
+          <a className="pill" href="tel:3475715717">
+            Call 347-571-5717 to book
           </a>
         </div>
         <div>
@@ -86,7 +86,7 @@ export default function Reset() {
           Start with physical therapy →
         </a>
       </section>
-      <Close />
+      <Close href="tel:3475715717" label="Call to book a recovery visit" />
     </Care>
   );
 }

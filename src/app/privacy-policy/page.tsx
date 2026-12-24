@@ -35,6 +35,20 @@ export default function PrivacyPolicyPage() {
         device, and usage information, through website hosting, security, and analytics services.
       </p>
 
+      <h2>Website analytics</h2>
+      <p>
+        On selected public pages, we use Google Analytics to measure visits
+        and clicks on scheduling, phone and pricing links. We use general page
+        categories and may use cookies and ad click identifiers to measure
+        Google Ads performance. Our website tag disables Google Signals and
+        ad personalization. A scheduling click does not confirm a booking.
+      </p>
+      <p>
+        We do not load this analytics tag on the recovery screening page.
+        The website tag does not collect your answers to that screening or
+        information you enter on external scheduling and intake forms.
+      </p>
+
       <h2>How We Use Information</h2>
       <p>
         We may use information to respond to requests, schedule and manage appointments, provide requested

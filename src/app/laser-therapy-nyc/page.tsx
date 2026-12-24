@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "Is laser covered by insurance?",
-    a: "Class IV laser is available as a self-pay service. A standalone session combining laser and radial shockwave is $60 and does not include focused shockwave. Focused shockwave care is a separate service with separate pricing. See the Insurance & Pricing page for details.",
+    a: "We offer Class IV laser or radial shockwave for $60 per self-pay session. Focused shockwave is a separate service at $150 per area.",
   },
 ];
 
@@ -65,32 +65,29 @@ export default function LaserTherapyNYCPage() {
         </div>
       </section>
 
-      {/* Combo with shockwave */}
+      {/* Standalone treatment options */}
       <section className="py-24 bg-brand-surface border-y border-brand-border">
         <div className="max-w-5xl mx-auto px-6">
-          <p className="type-label text-brand-gold mb-4">Combination Therapy</p>
-          <h2 className="type-display-m text-brand-white mb-3">Laser + Radial Shockwave: $60</h2>
+          <p className="type-label text-brand-gold mb-4">Self-pay treatment</p>
+          <h2 className="type-display-m text-brand-white mb-3">Class IV Laser or Radial Shockwave</h2>
           <p className="type-body-m text-brand-gold mb-8">
-            Standalone combination session · Focused shockwave is not included
+            30 minutes · $60 per session
           </p>
           <div className="grid md:grid-cols-2 gap-8 items-start">
             <div className="space-y-4 font-body font-light text-brand-muted text-base leading-relaxed">
               <p>
-                This self-pay option combines Class IV laser with radial shockwave in a single
-                30-minute session. It is a separate service for people who are not receiving focused
-                shockwave during that visit.
+                Dr. Wu will assess your symptoms and recommend Class IV laser or
+                radial shockwave based on the area being treated and your goals.
               </p>
               <p>
-                Whether this combination is appropriate depends on the treatment area, your symptoms,
-                and the clinical assessment. Focused shockwave care is priced separately.
+                If you’re looking for focused shockwave, that service costs $150 per area.
               </p>
             </div>
             <div className="p-8 border border-brand-gold/25 bg-brand-black" style={{ borderRadius: "2px" }}>
-              <p className="type-label text-brand-gold mb-3">What&apos;s included</p>
+              <p className="type-label text-brand-gold mb-3">What to expect</p>
               <ul className="space-y-3 font-body font-light text-brand-muted text-sm">
                 {[
-                  "Class IV laser — targeted to inflamed area",
-                  "Radial shockwave — mid-depth tissue",
+                  "Class IV laser or radial shockwave, based on your assessment",
                   "Post-treatment movement assessment",
                   "Guidance on home care and activity modification",
                   "Integration with your ongoing PT plan",

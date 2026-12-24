@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import Script from "next/script";
+import ClinicAnalytics from "@/components/ClinicAnalytics";
 import "./globals.css";
 import SiteChrome from "@/components/SiteChrome";
 import { entityIds, siteFacts } from "@/data/siteFacts";
 
-const GA_ID = "G-3YEWLJK86Q";
 const SITE_URL = siteFacts.url;
 const GOOGLE_BUSINESS_URL = "https://maps.app.goo.gl/o1A2ubZQXV9teScC6";
 
@@ -170,66 +169,9 @@ export default function RootLayout({
             __html: JSON.stringify(siteIdentitySchema),
           }}
         />
-        <Script
-          id="ga-loader"
-          strategy="afterInteractive">
-          {`
-            if (['ywphysicaltherapy.com','www.ywphysicaltherapy.com'].includes(location.hostname)) {
-              const script = document.createElement('script');
-              script.src = 'https://www.googletagmanager.com/gtag/js?id=${GA_ID}';
-              document.head.appendChild(script);
-            }
-          `}
-        </Script>
-        <Script id="ga-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${GA_ID}');
-          `}
-        </Script>
-        <Script id="ga-click-events" strategy="afterInteractive">
-          {`
-            document.addEventListener('click', function(e) {
-              const link = e.target.closest('a,button[data-film]');
-              if (!link || link.hasAttribute('data-review') || typeof gtag !== 'function') return;
-              const area = link.closest('[data-area]')?.dataset.area || 'site';
-              if (link.dataset.film) {
-                gtag('event','video_engagement',{cta_location:area,action:link.getAttribute('aria-pressed')==='true'?'pause':'play'});
-                return;
-              }
-              const path = link.pathname.replace(/[/]$/, '');
-              const local = link.origin === location.origin;
-              if (local && link.pathname === location.pathname && link.hash && link.hash !== '#shockwave-pricing-heading') return;
-              const shockwave = path.startsWith('/shockwave-');
-              const events = {
-                '/book':'booking_page_click',
-                '/insurance-pricing':'pricing_click',
-                '/human-system-reset':'service_select',
-                '/physical-therapy-near-penn-station':'service_select'
-              };
-              const event = {
-                'calendar.google.com':'book_assessment_click',
-                'calendar.app.google':'book_assessment_click',
-                'maps.app.goo.gl':'directions_click',
-                'docs.google.com':'insurance_form_click'
-              }[link.hostname]
-                || {'tel:':'phone_click','mailto:':'email_click'}[link.protocol]
-                || (local && (link.hash === '#shockwave-pricing-heading' ? 'pricing_click'
-                    : area === 'concerns' || shockwave ? 'service_select' : events[path]));
-              if (!event) return;
-              const service = local && event === 'service_select'
-                ? shockwave ? 'shockwave' : path === '/human-system-reset' ? 'wellness' : 'pt'
-                : location.pathname.startsWith('/shockwave-') ? 'shockwave' : undefined;
-              const destination = event === 'service_select' ? service
-                : local ? (link.hash === '#shockwave-pricing-heading' ? 'pricing' : path) : link.hostname || link.protocol;
-              gtag('event',event,{cta_location:area,service,event_label:destination});
-            });
-          `}
-        </Script>
       </head>
       <body className="min-h-full flex flex-col bg-brand-black text-brand-white" suppressHydrationWarning>
+        <ClinicAnalytics />
         <SiteChrome>{children}</SiteChrome>
       </body>
     </html>

@@ -219,6 +219,14 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# Only this empty analytics document may be framed by this site.
+# CSP frame-ancestors takes precedence over the legacy DENY fallback.
+[[headers]]
+  for = "/measurement/*"
+  [headers.values]
+    Content-Security-Policy = "frame-ancestors 'self'; default-src 'none'; script-src https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; img-src https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com"
+    X-Robots-Tag = "noindex, nofollow"
+
 # Security headers on all pages
 [[headers]]
   for = "/*"

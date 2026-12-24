@@ -72,7 +72,7 @@ export default function HomePage() {
           </p>
           <div className="actions">
             <a className="pill" href="/shockwave-therapy-nyc/">
-              Shockwave therapy · $200 first visit →
+              Shockwave therapy & pricing →
             </a>
             <a href={BOOKING_URL}>Book a PT evaluation ↗</a>
           </div>
@@ -126,9 +126,9 @@ export default function HomePage() {
             radial shockwave therapy.
           </p>
           <p>
-            Self-pay · $200 including evaluation and one area.
+            Focused shockwave only · $150 per area.
             <br />
-            Follow-ups $150 per treatment area.
+            Initial evaluation + one area · $200 self-pay.
           </p>
           <a className="pill" href="/shockwave-therapy-nyc/">
             Explore shockwave care ↗

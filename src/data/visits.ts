@@ -12,10 +12,10 @@ export const physicalTherapyPricing = [
     desc: "Manual therapy, mobility training, neuromuscular retraining, and technology application. Always one-on-one with Dr. Wu.",
   },
   {
-    service: "Shockwave Care — One Treatment Area",
+    service: "Focused Shockwave Only — One Area",
     price: "$150",
     tag: "Self-pay only",
-    desc: "The first visit costs $200 for an evaluation and treatment of one area. Follow-up visits cost $150 per treatment area.",
+    desc: "Focused shockwave alone costs $150 per treatment area. An initial evaluation with shockwave for one area costs $200 total.",
   },
   {
     service: "Laser + Radial Shockwave — Standalone Session",

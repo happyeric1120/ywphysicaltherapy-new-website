@@ -36,8 +36,11 @@ export default function Book() {
         <br />
         <strong>Initial PT evaluation · $200</strong>
         <br />
-        Shockwave · $200 first visit for one area, $150 per area for follow-ups.
-        Shockwave is self-pay.
+        Focused shockwave only · $150 per area.
+        <br />
+        Initial evaluation + shockwave for one area · $200 total.
+        <br />
+        Shockwave is self-pay, even when you use insurance for PT.
       </Opening>
       <section className="pad pair light">
         <div>

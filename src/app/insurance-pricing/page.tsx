@@ -50,15 +50,17 @@ export default function Pricing() {
         <br />
         <strong>Shockwave · Self-pay</strong>
         <br />
-        $200 first visit including evaluation and one area. Follow-ups are $150
-        per area.
+        Focused shockwave only · $150 per area.
+        <br />
+        Initial evaluation + shockwave for one area · $200 total.
       </Opening>
       <section className="pad light" id="pt">
         <h2>Physical Therapy</h2>
         <p>
-          <a href="/shockwave-therapy-nyc/">First shockwave visit</a> including
-          evaluation, $200. Follow-up shockwave care is $150 per treatment area.
-          The $60 option excludes focused shockwave.
+          If you use insurance for PT,{" "}
+          <a href="/shockwave-therapy-nyc/">focused shockwave</a> is a
+          separate self-pay charge. The $60 laser and radial shockwave
+          session does not include focused shockwave.
         </p>
         {physicalTherapyPricing.map((r) => (
           <details key={r.service}>

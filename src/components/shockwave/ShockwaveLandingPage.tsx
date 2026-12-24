@@ -114,9 +114,9 @@ export default function ShockwaveLandingPage({
             <h1>{page.h1}</h1>
             <ClinicianLink />
             <p>
-              <strong>$200 first visit</strong> · Evaluation and one area
+              <strong>Focused shockwave only · $150</strong> per area
               <br />
-              $150 per area for follow-ups · Self-pay
+              Evaluation + one area · $200 self-pay
             </p>
             <div className="actions">
               <BookingButton label="Check availability ↗" className="pill" />
@@ -306,52 +306,39 @@ export default function ShockwaveLandingPage({
               <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-start">
                 <div>
                   <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#ff9865]">
-                    Follow-up shockwave care
+                    Standalone treatment
                   </p>
                   <h3 className="mt-3 font-display text-3xl font-bold tracking-[-0.045em]">
-                    One treatment area
+                    Focused shockwave
                   </h3>
                 </div>
                 <p className="font-display text-6xl font-bold tracking-[-0.07em]">
                   $150
                 </p>
               </div>
-              <div className="mt-9 grid gap-px bg-white/15 sm:grid-cols-2">
-                {[
-                  "Focused shockwave",
-                  "Radial shockwave when indicated",
-                  "Rapid Release when indicated",
-                  "Guided exercise when indicated",
-                ].map((item) => (
-                  <div
-                    key={item}
-                    className="bg-[#101114] px-4 py-4 text-sm text-white/75"
-                  >
-                    <span className="mr-2 text-[#ff9865]" aria-hidden="true">
-                      ✓
-                    </span>
-                    {item}
-                  </div>
-                ))}
-              </div>
+              <p className="mt-6 text-base leading-7 text-white/85">
+                $150 for focused shockwave alone on one treatment area.
+                If you use insurance for physical therapy, shockwave is a
+                separate self-pay charge.
+              </p>
             </article>
 
             <div className="grid gap-4">
               <article className="border border-[#a6441d]/25 bg-[#fff1e7] p-7 sm:p-8">
                 <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#a6441d]">
-                  Your first visit
+                  Initial evaluation and treatment
                 </p>
                 <div className="mt-3 flex items-baseline justify-between gap-5">
                   <h3 className="font-display text-2xl font-bold tracking-[-0.04em]">
-                    Evaluation + one area
+                    Evaluation + shockwave
                   </h3>
                   <span className="font-display text-4xl font-bold tracking-[-0.055em]">
                     $200
                   </span>
                 </div>
                 <p className="mt-4 text-sm leading-6 text-[#61666e]">
-                  A clinical evaluation is required before your first shockwave
-                  treatment.
+                  The $200 total covers the initial evaluation and treatment of one area.
+                  Dr. Wu evaluates you before your first shockwave treatment.
                 </p>
               </article>
               <article className="border border-black/10 bg-[#f6f2eb] p-7 sm:p-8">
